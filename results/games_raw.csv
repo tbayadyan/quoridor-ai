@@ -1,0 +1,73 @@
+start_position,size,player1_agent,player2_agent,time_per_move,winner_agent,plies,seconds,p1_avg_depth,p1_avg_nodes,p1_avg_time_ms,p2_avg_depth,p2_avg_nodes,p2_avg_time_ms
+5x5-opening-1,5,Minimax,Alpha-beta,1.0,Alpha-beta,22,11.6,5.73,126823.8,565.1,7.36,89470.0,486.7
+5x5-opening-1,5,Alpha-beta,Minimax,1.0,Alpha-beta,21,11.4,6.64,49615.6,398.0,5.4,172591.3,704.5
+5x5-opening-1,5,Minimax,Alpha-beta + ordering,1.0,Alpha-beta + ordering,18,7.1,5.22,74623.1,445.6,6.0,21797.3,338.4
+5x5-opening-1,5,Alpha-beta + ordering,Minimax,1.0,Alpha-beta + ordering,25,13.4,7.62,43614.1,484.5,6.0,104321.6,591.3
+5x5-opening-1,5,Alpha-beta,Alpha-beta + ordering,1.0,Alpha-beta,25,12.8,6.85,86581.3,553.8,7.5,45176.9,469.3
+5x5-opening-1,5,Alpha-beta + ordering,Alpha-beta,1.0,Alpha-beta,22,12.3,7.45,49825.5,542.9,6.45,77294.5,577.6
+5x5-opening-2,5,Minimax,Alpha-beta,1.0,Alpha-beta,18,11.1,4.0,140424.0,670.5,5.0,63292.6,565.0
+5x5-opening-2,5,Alpha-beta,Minimax,1.0,Alpha-beta,17,10.1,5.0,53515.2,561.5,4.0,99143.1,630.1
+5x5-opening-2,5,Minimax,Alpha-beta + ordering,1.0,Alpha-beta + ordering,24,10.7,6.33,139175.8,584.4,8.25,20604.8,305.6
+5x5-opening-2,5,Alpha-beta + ordering,Minimax,1.0,Alpha-beta + ordering,25,14.1,7.85,46460.2,527.2,6.5,111541.2,604.2
+5x5-opening-2,5,Alpha-beta,Alpha-beta + ordering,1.0,Alpha-beta + ordering,18,10.4,5.11,85815.4,686.9,5.78,33438.1,471.2
+5x5-opening-2,5,Alpha-beta + ordering,Alpha-beta,1.0,Alpha-beta,22,10.8,7.36,35284.7,442.5,6.45,95654.9,535.2
+5x5-opening-3,5,Minimax,Alpha-beta,1.0,Alpha-beta,14,6.4,4.14,138026.1,571.7,5.0,42309.3,338.6
+5x5-opening-3,5,Alpha-beta,Minimax,1.0,Minimax,22,14.2,6.91,86884.8,587.9,5.18,149342.5,702.9
+5x5-opening-3,5,Minimax,Alpha-beta + ordering,1.0,Alpha-beta + ordering,20,10.3,5.2,121386.1,604.4,6.3,31143.6,428.8
+5x5-opening-3,5,Alpha-beta + ordering,Minimax,1.0,Minimax,26,13.0,8.46,39731.5,455.1,6.23,122999.0,542.2
+5x5-opening-3,5,Alpha-beta,Alpha-beta + ordering,1.0,Alpha-beta + ordering,18,7.1,6.33,53034.2,446.0,6.22,25352.3,340.0
+5x5-opening-3,5,Alpha-beta + ordering,Alpha-beta,1.0,Alpha-beta,22,8.9,7.91,35177.0,405.9,7.36,66109.5,403.8
+5x5-opening-4,5,Minimax,Alpha-beta,1.0,Alpha-beta,16,10.5,4.0,140869.4,756.9,5.25,55528.9,557.5
+5x5-opening-4,5,Alpha-beta,Minimax,1.0,Alpha-beta,21,12.2,6.55,68480.4,470.5,5.3,163580.4,705.3
+5x5-opening-4,5,Minimax,Alpha-beta + ordering,1.0,Alpha-beta + ordering,26,9.4,8.08,104401.8,461.4,9.08,18583.8,260.5
+5x5-opening-4,5,Alpha-beta + ordering,Minimax,1.0,Alpha-beta + ordering,17,8.4,5.67,34119.2,452.2,5.12,104226.9,535.7
+5x5-opening-4,5,Alpha-beta,Alpha-beta + ordering,1.0,Alpha-beta + ordering,18,10.4,5.11,87640.7,687.2,5.78,33282.7,472.4
+5x5-opening-4,5,Alpha-beta + ordering,Alpha-beta,1.0,Alpha-beta + ordering,21,10.6,6.73,38500.5,461.4,6.6,79585.3,548.1
+7x7-opening-1,7,Minimax,Alpha-beta,1.0,Alpha-beta,34,20.2,5.76,88948.2,660.5,7.06,45069.9,525.0
+7x7-opening-1,7,Alpha-beta,Minimax,1.0,Alpha-beta,37,25.5,5.53,52937.1,641.1,4.67,97619.0,740.8
+7x7-opening-1,7,Minimax,Alpha-beta + ordering,1.0,Alpha-beta + ordering,38,29.2,4.16,96109.9,817.5,5.74,26080.1,719.8
+7x7-opening-1,7,Alpha-beta + ordering,Minimax,1.0,Alpha-beta + ordering,29,24.1,4.27,40140.3,802.9,2.71,101257.1,861.9
+7x7-opening-1,7,Alpha-beta,Alpha-beta + ordering,1.0,Alpha-beta + ordering,46,29.8,7.0,63185.8,658.4,6.52,37759.2,639.2
+7x7-opening-1,7,Alpha-beta + ordering,Alpha-beta,1.0,Alpha-beta + ordering,33,26.5,5.29,53888.3,779.0,5.25,121251.8,828.8
+7x7-opening-2,7,Minimax,Alpha-beta,1.0,Alpha-beta,30,24.2,3.27,112538.2,843.2,4.47,62899.5,772.4
+7x7-opening-2,7,Alpha-beta,Minimax,1.0,Minimax,38,32.5,4.21,75040.7,866.1,3.37,92509.5,843.5
+7x7-opening-2,7,Minimax,Alpha-beta + ordering,1.0,Alpha-beta + ordering,32,26.8,2.88,106133.5,877.3,4.69,45540.9,800.5
+7x7-opening-2,7,Alpha-beta + ordering,Minimax,1.0,Alpha-beta + ordering,29,24.1,4.33,42281.9,803.2,3.0,101946.6,862.9
+7x7-opening-2,7,Alpha-beta,Alpha-beta + ordering,1.0,Alpha-beta + ordering,32,21.6,5.12,62856.4,712.1,5.56,30578.9,640.6
+7x7-opening-2,7,Alpha-beta + ordering,Alpha-beta,1.0,Alpha-beta + ordering,25,20.6,3.85,34428.4,808.9,3.67,58049.9,842.2
+7x7-opening-3,7,Minimax,Alpha-beta,1.0,Alpha-beta,46,32.8,4.83,96125.4,757.5,6.57,61732.4,670.5
+7x7-opening-3,7,Alpha-beta,Minimax,1.0,Alpha-beta,31,26.1,4.12,59380.2,815.6,3.0,94865.1,871.8
+7x7-opening-3,7,Minimax,Alpha-beta + ordering,1.0,Alpha-beta + ordering,42,29.5,5.86,114317.7,780.3,8.67,33747.0,623.2
+7x7-opening-3,7,Alpha-beta + ordering,Minimax,1.0,Alpha-beta + ordering,29,25.8,4.13,27533.9,851.1,2.64,99512.4,929.7
+7x7-opening-3,7,Alpha-beta,Alpha-beta + ordering,1.0,Alpha-beta + ordering,38,24.1,6.74,49486.8,652.8,6.95,26833.3,613.1
+7x7-opening-3,7,Alpha-beta + ordering,Alpha-beta,1.0,Alpha-beta + ordering,37,21.0,7.42,26869.4,556.4,7.17,63703.3,580.7
+7x7-opening-4,7,Minimax,Alpha-beta,1.0,Alpha-beta,38,29.9,3.89,115071.4,835.0,5.21,65829.7,736.8
+7x7-opening-4,7,Alpha-beta,Minimax,1.0,Alpha-beta,37,23.8,6.26,45524.6,593.8,5.17,103360.3,696.3
+7x7-opening-4,7,Minimax,Alpha-beta + ordering,1.0,Alpha-beta + ordering,42,28.3,4.86,90109.3,725.0,7.24,27889.5,621.6
+7x7-opening-4,7,Alpha-beta + ordering,Minimax,1.0,Alpha-beta + ordering,41,30.1,7.86,36455.4,659.7,5.8,143594.0,813.4
+7x7-opening-4,7,Alpha-beta,Alpha-beta + ordering,1.0,Alpha-beta + ordering,42,31.7,5.62,81512.0,786.4,6.24,39143.6,721.6
+7x7-opening-4,7,Alpha-beta + ordering,Alpha-beta,1.0,Alpha-beta + ordering,43,34.6,5.27,33404.8,792.2,5.29,57317.7,815.7
+9x9-opening-1,9,Minimax,Alpha-beta,1.0,Alpha-beta,66,54.7,4.24,70744.3,859.8,5.3,56550.2,797.5
+9x9-opening-1,9,Alpha-beta,Minimax,1.0,Alpha-beta,43,32.2,4.27,38820.0,730.0,3.43,61591.4,766.9
+9x9-opening-1,9,Minimax,Alpha-beta + ordering,1.0,Alpha-beta + ordering,58,44.9,3.93,68166.6,814.0,5.03,22666.2,736.0
+9x9-opening-1,9,Alpha-beta + ordering,Minimax,1.0,Minimax,68,55.3,5.91,34767.9,782.2,4.44,75975.6,844.4
+9x9-opening-1,9,Alpha-beta,Alpha-beta + ordering,1.0,Alpha-beta,53,40.6,6.15,64140.6,765.5,6.54,31257.3,766.5
+9x9-opening-1,9,Alpha-beta + ordering,Alpha-beta,1.0,Alpha-beta,44,36.8,3.82,28735.8,840.8,3.68,55154.8,831.7
+9x9-opening-2,9,Minimax,Alpha-beta,1.0,Alpha-beta,40,37.0,2.0,124187.4,952.5,3.0,63860.8,895.1
+9x9-opening-2,9,Alpha-beta,Minimax,1.0,Alpha-beta,65,60.5,4.45,75027.0,913.8,3.19,86055.3,947.0
+9x9-opening-2,9,Minimax,Alpha-beta + ordering,1.0,Alpha-beta + ordering,40,36.0,2.1,71871.1,914.8,3.0,26588.9,883.6
+9x9-opening-2,9,Alpha-beta + ordering,Minimax,1.0,Alpha-beta + ordering,63,51.0,7.69,30180.1,771.4,5.71,82651.9,849.1
+9x9-opening-2,9,Alpha-beta,Alpha-beta + ordering,1.0,Alpha-beta,65,50.7,8.48,90413.9,767.1,8.91,35130.7,792.5
+9x9-opening-2,9,Alpha-beta + ordering,Alpha-beta,1.0,Alpha-beta + ordering,65,48.6,8.52,32654.2,749.2,8.22,77136.2,746.8
+9x9-opening-3,9,Minimax,Alpha-beta,1.0,Minimax,57,46.6,5.34,70747.4,855.0,7.32,63281.9,780.0
+9x9-opening-3,9,Alpha-beta,Minimax,1.0,Minimax,68,63.3,4.29,61421.8,921.5,2.91,74348.7,939.2
+9x9-opening-3,9,Minimax,Alpha-beta + ordering,1.0,Alpha-beta + ordering,42,37.6,2.48,75769.8,920.8,3.43,36251.0,871.3
+9x9-opening-3,9,Alpha-beta + ordering,Minimax,1.0,Alpha-beta + ordering,53,50.2,3.33,29675.1,930.3,2.38,90866.3,963.0
+9x9-opening-3,9,Alpha-beta,Alpha-beta + ordering,1.0,Alpha-beta,49,44.8,3.76,63824.9,901.9,3.42,51261.4,928.0
+9x9-opening-3,9,Alpha-beta + ordering,Alpha-beta,1.0,Alpha-beta + ordering,61,44.4,7.84,34208.6,703.7,7.4,91963.7,754.2
+9x9-opening-4,9,Minimax,Alpha-beta,1.0,Alpha-beta,50,45.5,2.56,74314.8,931.0,3.48,56018.5,888.7
+9x9-opening-4,9,Alpha-beta,Minimax,1.0,Alpha-beta,69,56.6,5.34,58378.4,795.1,4.26,72669.7,846.0
+9x9-opening-4,9,Minimax,Alpha-beta + ordering,1.0,Alpha-beta + ordering,64,50.3,5.44,94872.1,820.8,7.25,31329.5,750.3
+9x9-opening-4,9,Alpha-beta + ordering,Minimax,1.0,Minimax,76,68.9,4.71,55460.1,899.0,3.5,89870.5,915.1
+9x9-opening-4,9,Alpha-beta,Alpha-beta + ordering,1.0,Alpha-beta,53,47.8,4.0,118369.7,903.2,4.31,50689.2,901.7
+9x9-opening-4,9,Alpha-beta + ordering,Alpha-beta,1.0,Alpha-beta + ordering,65,48.9,9.0,32026.4,749.8,8.84,82531.8,754.1

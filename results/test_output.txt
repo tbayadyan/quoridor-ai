@@ -1,0 +1,38 @@
+test_alphabeta_equals_minimax (test_agents.TestAgreement.test_alphabeta_equals_minimax)
+Same depth and move order -> same move and value, fewer nodes. ... ok
+test_game_not_changed (test_agents.TestAgreement.test_game_not_changed) ... ok
+test_events_are_consistent (test_agents.TestRecorder.test_events_are_consistent) ... ok
+test_blocks_opponent_about_to_win (test_agents.TestTactics.test_blocks_opponent_about_to_win) ... ok
+test_takes_the_win (test_agents.TestTactics.test_takes_the_win) ... ok
+test_time_cap_stops_fixed_depth (test_agents.TestTimeLimit.test_time_cap_stops_fixed_depth) ... ok
+test_time_limit_is_respected (test_agents.TestTimeLimit.test_time_limit_is_respected) ... ok
+test_no_diagonal_steps (test_game.TestPawnMoves.test_no_diagonal_steps) ... ok
+test_side_jump_at_board_edge (test_game.TestPawnMoves.test_side_jump_at_board_edge) ... ok
+test_side_jump_when_wall_behind (test_game.TestPawnMoves.test_side_jump_when_wall_behind) ... ok
+test_straight_jump (test_game.TestPawnMoves.test_straight_jump) ... ok
+test_wall_blocks_step (test_game.TestPawnMoves.test_wall_blocks_step) ... ok
+test_random_games_finish_and_stay_legal (test_game.TestRandomGames.test_random_games_finish_and_stay_legal) ... ok
+test_notation_round_trip (test_game.TestSetup.test_notation_round_trip) ... ok
+test_start_move_count_9x9 (test_game.TestSetup.test_start_move_count_9x9) ... ok
+test_start_positions (test_game.TestSetup.test_start_positions) ... ok
+test_wall_slot_counts (test_game.TestSetup.test_wall_slot_counts) ... ok
+test_legal_walls_match_bruteforce (test_game.TestWalls.test_legal_walls_match_bruteforce)
+The BFS shortcut must give exactly the same walls as checking every wall. ... ok
+test_overlap_and_cross (test_game.TestWalls.test_overlap_and_cross) ... ok
+test_save_load (test_game.TestWalls.test_save_load) ... ok
+test_undo_restores_everything (test_game.TestWalls.test_undo_restores_everything) ... ok
+test_wall_cannot_trap (test_game.TestWalls.test_wall_cannot_trap) ... ok
+test_cells_round_trip (test_geometry.TestHitTest.test_cells_round_trip) ... ok
+test_outside (test_geometry.TestHitTest.test_outside) ... ok
+test_walls_round_trip (test_geometry.TestHitTest.test_walls_round_trip) ... ok
+test_compare_tab (test_gui_smoke.TestGuiSmoke.test_compare_tab) ... skipped 'uses the fake tkinter only when the real one is missing'
+test_experiments_tab (test_gui_smoke.TestGuiSmoke.test_experiments_tab) ... skipped 'uses the fake tkinter only when the real one is missing'
+test_play_tab (test_gui_smoke.TestGuiSmoke.test_play_tab) ... skipped 'uses the fake tkinter only when the real one is missing'
+test_search_tab (test_gui_smoke.TestGuiSmoke.test_search_tab) ... skipped 'uses the fake tkinter only when the real one is missing'
+test_search_tab_too_big (test_gui_smoke.TestGuiSmoke.test_search_tab_too_big) ... skipped 'uses the fake tkinter only when the real one is missing'
+test_watch_tab (test_gui_smoke.TestGuiSmoke.test_watch_tab) ... skipped 'uses the fake tkinter only when the real one is missing'
+
+----------------------------------------------------------------------
+Ran 31 tests in 5.105s
+
+OK (skipped=6)

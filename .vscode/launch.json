@@ -1,0 +1,56 @@
+{
+    // Choose one of these in VS Code: Run and Debug (Ctrl+Shift+D / Cmd+Shift+D), then press the green arrow.
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "1. Run the Quoridor app",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "2. Run all tests",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "unittest",
+            "args": ["discover", "-v", "tests"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "3. Experiments: quick (a few minutes)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_experiments.py",
+            "args": ["--quick"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "4. Experiments: full, for the report (1-2 hours)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_experiments.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "5. Make charts from results (needs matplotlib)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/make_charts.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "6. Recreate the 36 test positions",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "quoridor.positions",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ]
+}

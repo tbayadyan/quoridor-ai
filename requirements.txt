@@ -1,0 +1,5 @@
+# The app, the experiments and the tests use only Python's standard library
+# (Python 3.8 or newer, with Tkinter, which comes with the python.org installer).
+#
+# Only make_charts.py needs this extra package:
+matplotlib>=3.5

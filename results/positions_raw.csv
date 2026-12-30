@@ -1,0 +1,433 @@
+position,size,phase,legal_moves,walls_left,agent,agent_key,mode,setting,move,value,nodes,leaves,cutoffs,time_ms,runs,depth_reached,stopped,pruning_pct,same_move_as_minimax,same_value_as_minimax,ref_depth,matches_deeper,quality_loss
+5x5-opening-1,5,opening,36,8,Minimax,minimax,depth,1,c3,1.0,37,36,0,0.522,5,1,0,0.0,1,1,3,0,1.0
+5x5-opening-1,5,opening,36,8,Alpha-beta,alphabeta,depth,1,c3,1.0,37,36,0,0.434,5,1,0,0.0,1,1,3,0,1.0
+5x5-opening-1,5,opening,36,8,Alpha-beta + ordering,ordered,depth,1,c3,1.0,37,36,0,0.484,5,1,0,0.0,1,1,3,0,1.0
+5x5-opening-1,5,opening,36,8,Minimax,minimax,depth,2,b1h,-0.5,1213,1176,0,6.144,5,2,0,0.0,1,1,4,1,0
+5x5-opening-1,5,opening,36,8,Alpha-beta,alphabeta,depth,2,b1h,-0.5,172,135,34,1.963,5,2,0,85.82,1,1,4,1,0
+5x5-opening-1,5,opening,36,8,Alpha-beta + ordering,ordered,depth,2,b1h,-0.5,176,138,34,2.614,5,2,0,85.49,1,1,4,1,0
+5x5-opening-1,5,opening,36,8,Minimax,minimax,depth,3,b1h,1.0,35795,34582,0,181.219,5,3,0,0.0,1,1,5,1,0
+5x5-opening-1,5,opening,36,8,Alpha-beta,alphabeta,depth,3,b1h,1.0,2954,2723,148,19.13,5,3,0,91.75,1,1,5,1,0
+5x5-opening-1,5,opening,36,8,Alpha-beta + ordering,ordered,depth,3,b1h,1.0,1552,1407,101,13.048,5,3,0,95.66,1,1,5,1,0
+5x5-opening-1,5,opening,36,8,Minimax,minimax,time,1.0,b1h,1.0,197312,190549,0,1000.14,1,3,0,,,,,,
+5x5-opening-1,5,opening,36,8,Alpha-beta,alphabeta,time,1.0,b1h,1.0,125824,110769,11338,1000.941,1,5,0,,,,,,
+5x5-opening-1,5,opening,36,8,Alpha-beta + ordering,ordered,time,1.0,b1h,1.0,70848,55112,13619,1000.49,1,5,0,,,,,,
+5x5-opening-2,5,opening,36,8,Minimax,minimax,depth,1,c3,1.0,37,36,0,0.185,5,1,0,0.0,1,1,3,0,1.0
+5x5-opening-2,5,opening,36,8,Alpha-beta,alphabeta,depth,1,c3,1.0,37,36,0,0.19,5,1,0,0.0,1,1,3,0,1.0
+5x5-opening-2,5,opening,36,8,Alpha-beta + ordering,ordered,depth,1,c3,1.0,37,36,0,0.213,5,1,0,0.0,1,1,3,0,1.0
+5x5-opening-2,5,opening,36,8,Minimax,minimax,depth,2,b1h,-0.5,1213,1176,0,6.362,5,2,0,0.0,1,1,4,1,0
+5x5-opening-2,5,opening,36,8,Alpha-beta,alphabeta,depth,2,b1h,-0.5,172,135,34,2.016,5,2,0,85.82,1,1,4,1,0
+5x5-opening-2,5,opening,36,8,Alpha-beta + ordering,ordered,depth,2,b1h,-0.5,176,138,34,2.79,5,2,0,85.49,1,1,4,1,0
+5x5-opening-2,5,opening,36,8,Minimax,minimax,depth,3,b1h,1.0,35795,34582,0,186.654,5,3,0,0.0,1,1,5,1,0
+5x5-opening-2,5,opening,36,8,Alpha-beta,alphabeta,depth,3,b1h,1.0,2954,2723,148,19.886,5,3,0,91.75,1,1,5,1,0
+5x5-opening-2,5,opening,36,8,Alpha-beta + ordering,ordered,depth,3,b1h,1.0,1552,1407,101,13.355,5,3,0,95.66,1,1,5,1,0
+5x5-opening-2,5,opening,36,8,Minimax,minimax,time,1.0,b1h,1.0,193344,186733,0,1000.254,1,3,0,,,,,,
+5x5-opening-2,5,opening,36,8,Alpha-beta,alphabeta,time,1.0,a1h,-0.5,124544,109934,10923,1000.064,1,4,0,,,,,,
+5x5-opening-2,5,opening,36,8,Alpha-beta + ordering,ordered,time,1.0,b1h,1.0,70144,54530,13526,1001.114,1,5,0,,,,,,
+5x5-opening-3,5,opening,31,7,Minimax,minimax,depth,1,c2,-0.5,32,31,0,0.166,5,1,0,0.0,1,1,3,1,0
+5x5-opening-3,5,opening,31,7,Alpha-beta,alphabeta,depth,1,c2,-0.5,32,31,0,0.184,5,1,0,0.0,1,1,3,1,0
+5x5-opening-3,5,opening,31,7,Alpha-beta + ordering,ordered,depth,1,c2,-0.5,32,31,0,0.197,5,1,0,0.0,1,1,3,1,0
+5x5-opening-3,5,opening,31,7,Minimax,minimax,depth,2,c2,-1.5,896,864,0,4.943,5,2,0,0.0,1,1,4,0,0.5
+5x5-opening-3,5,opening,31,7,Alpha-beta,alphabeta,depth,2,c2,-1.5,121,89,30,1.714,5,2,0,86.5,1,1,4,0,0.5
+5x5-opening-3,5,opening,31,7,Alpha-beta + ordering,ordered,depth,2,c2,-1.5,125,92,30,2.26,5,2,0,86.05,1,1,4,0,0.5
+5x5-opening-3,5,opening,31,7,Minimax,minimax,depth,3,c2,0.0,22280,21384,0,124.216,5,3,0,0.0,1,1,5,1,0
+5x5-opening-3,5,opening,31,7,Alpha-beta,alphabeta,depth,3,c2,0.0,1119,1024,58,8.319,5,3,0,94.98,1,1,5,1,0
+5x5-opening-3,5,opening,31,7,Alpha-beta + ordering,ordered,depth,3,c2,0.0,1297,1163,91,11.993,5,3,0,94.18,1,1,5,1,0
+5x5-opening-3,5,opening,31,7,Minimax,minimax,time,1.0,c2,0.0,176000,168226,0,1000.006,1,3,0,,,,,,
+5x5-opening-3,5,opening,31,7,Alpha-beta,alphabeta,time,1.0,c2,0.5,106496,87930,15266,1000.63,1,5,0,,,,,,
+5x5-opening-3,5,opening,31,7,Alpha-beta + ordering,ordered,time,1.0,c2,0.5,82624,67570,12021,1000.06,1,5,0,,,,,,
+5x5-opening-4,5,opening,36,8,Minimax,minimax,depth,1,c3,1.0,37,36,0,0.18,5,1,0,0.0,1,1,3,0,1.0
+5x5-opening-4,5,opening,36,8,Alpha-beta,alphabeta,depth,1,c3,1.0,37,36,0,0.181,5,1,0,0.0,1,1,3,0,1.0
+5x5-opening-4,5,opening,36,8,Alpha-beta + ordering,ordered,depth,1,c3,1.0,37,36,0,0.201,5,1,0,0.0,1,1,3,0,1.0
+5x5-opening-4,5,opening,36,8,Minimax,minimax,depth,2,b1h,-0.5,1213,1176,0,6.294,5,2,0,0.0,1,1,4,1,0
+5x5-opening-4,5,opening,36,8,Alpha-beta,alphabeta,depth,2,b1h,-0.5,172,135,34,2.065,5,2,0,85.82,1,1,4,1,0
+5x5-opening-4,5,opening,36,8,Alpha-beta + ordering,ordered,depth,2,b1h,-0.5,176,138,34,2.835,5,2,0,85.49,1,1,4,1,0
+5x5-opening-4,5,opening,36,8,Minimax,minimax,depth,3,b1h,1.0,35795,34582,0,188.813,5,3,0,0.0,1,1,5,1,0
+5x5-opening-4,5,opening,36,8,Alpha-beta,alphabeta,depth,3,b1h,1.0,2954,2723,148,20.044,5,3,0,91.75,1,1,5,1,0
+5x5-opening-4,5,opening,36,8,Alpha-beta + ordering,ordered,depth,3,b1h,1.0,1552,1407,101,13.728,5,3,0,95.66,1,1,5,1,0
+5x5-opening-4,5,opening,36,8,Minimax,minimax,time,1.0,b1h,1.0,191296,184762,0,1000.02,1,3,0,,,,,,
+5x5-opening-4,5,opening,36,8,Alpha-beta,alphabeta,time,1.0,a1h,-0.5,123136,108622,10872,1000.239,1,4,0,,,,,,
+5x5-opening-4,5,opening,36,8,Alpha-beta + ordering,ordered,time,1.0,b1h,1.0,69248,53839,13354,1000.114,1,5,0,,,,,,
+5x5-middle-1,5,middle,22,5,Minimax,minimax,depth,1,a1h,0.0,23,22,0,0.186,5,1,0,0.0,1,1,3,1,0
+5x5-middle-1,5,middle,22,5,Alpha-beta,alphabeta,depth,1,a1h,0.0,23,22,0,0.19,5,1,0,0.0,1,1,3,1,0
+5x5-middle-1,5,middle,22,5,Alpha-beta + ordering,ordered,depth,1,c3v,0.0,23,22,0,0.207,5,1,0,0.0,0,1,3,0,0.5
+5x5-middle-1,5,middle,22,5,Minimax,minimax,depth,2,a1h,-1.5,454,431,0,3.6,5,2,0,0.0,1,1,4,1,0
+5x5-middle-1,5,middle,22,5,Alpha-beta,alphabeta,depth,2,a1h,-1.5,138,115,19,1.882,5,2,0,69.6,1,1,4,1,0
+5x5-middle-1,5,middle,22,5,Alpha-beta + ordering,ordered,depth,2,c3v,-1.5,87,63,21,1.913,5,2,0,80.84,0,1,4,0,0.5
+5x5-middle-1,5,middle,22,5,Minimax,minimax,depth,3,a1h,0.0,7286,6832,0,59.507,5,3,0,0.0,1,1,5,1,0
+5x5-middle-1,5,middle,22,5,Alpha-beta,alphabeta,depth,3,a1h,0.0,1292,1143,101,13.735,5,3,0,82.27,1,1,5,1,0
+5x5-middle-1,5,middle,22,5,Alpha-beta + ordering,ordered,depth,3,a1h,0.0,889,773,74,11.584,5,3,0,87.8,1,1,5,1,0
+5x5-middle-1,5,middle,22,5,Minimax,minimax,time,1.0,a1h,-1.0,123840,115081,0,1000.117,1,4,0,,,,,,
+5x5-middle-1,5,middle,22,5,Alpha-beta,alphabeta,time,1.0,a1h,0.0,76160,60079,12301,1000.369,1,5,0,,,,,,
+5x5-middle-1,5,middle,22,5,Alpha-beta + ordering,ordered,time,1.0,a1h,-1.0,51520,33782,13414,1000.107,1,6,0,,,,,,
+5x5-middle-2,5,middle,18,3,Minimax,minimax,depth,1,e4,2.5,19,18,0,0.092,5,1,0,0.0,1,1,3,1,0
+5x5-middle-2,5,middle,18,3,Alpha-beta,alphabeta,depth,1,e4,2.5,19,18,0,0.093,5,1,0,0.0,1,1,3,1,0
+5x5-middle-2,5,middle,18,3,Alpha-beta + ordering,ordered,depth,1,e4,2.5,19,18,0,0.114,5,1,0,0.0,1,1,3,1,0
+5x5-middle-2,5,middle,18,3,Minimax,minimax,depth,2,e4,1.5,298,279,0,1.57,5,2,0,0.0,1,1,4,1,0
+5x5-middle-2,5,middle,18,3,Alpha-beta,alphabeta,depth,2,e4,1.5,74,55,16,0.701,5,2,0,75.17,1,1,4,1,0
+5x5-middle-2,5,middle,18,3,Alpha-beta + ordering,ordered,depth,2,e4,1.5,76,56,17,0.963,5,2,0,74.5,1,1,4,1,0
+5x5-middle-2,5,middle,18,3,Minimax,minimax,depth,3,e4,997,3871,3573,0,20.378,5,3,0,0.0,1,1,5,1,0
+5x5-middle-2,5,middle,18,3,Alpha-beta,alphabeta,depth,3,e4,997,397,323,53,2.886,5,3,0,89.74,1,1,5,1,0
+5x5-middle-2,5,middle,18,3,Alpha-beta + ordering,ordered,depth,3,e4,997,431,354,54,3.888,5,3,0,88.87,1,1,5,1,0
+5x5-middle-2,5,middle,18,3,Minimax,minimax,time,1.0,e4,997,4188,3870,0,21.894,1,3,0,,,,,,
+5x5-middle-2,5,middle,18,3,Alpha-beta,alphabeta,time,1.0,e4,997,490,396,69,3.675,1,3,0,,,,,,
+5x5-middle-2,5,middle,18,3,Alpha-beta + ordering,ordered,time,1.0,e4,997,431,354,54,3.887,1,3,0,,,,,,
+5x5-middle-3,5,middle,23,5,Minimax,minimax,depth,1,d4h,0.0,24,23,0,0.157,5,1,0,0.0,1,1,3,0,0.5
+5x5-middle-3,5,middle,23,5,Alpha-beta,alphabeta,depth,1,d4h,0.0,24,23,0,0.154,5,1,0,0.0,1,1,3,0,0.5
+5x5-middle-3,5,middle,23,5,Alpha-beta + ordering,ordered,depth,1,d2v,0.0,24,23,0,0.161,5,1,0,0.0,0,1,3,1,0
+5x5-middle-3,5,middle,23,5,Minimax,minimax,depth,2,d4h,-1.5,509,485,0,3.129,5,2,0,0.0,1,1,4,0,0.5
+5x5-middle-3,5,middle,23,5,Alpha-beta,alphabeta,depth,2,d4h,-1.5,131,107,20,1.443,5,2,0,74.26,1,1,4,0,0.5
+5x5-middle-3,5,middle,23,5,Alpha-beta + ordering,ordered,depth,2,d2v,-1.5,91,66,22,1.639,5,2,0,82.12,0,1,4,1,0
+5x5-middle-3,5,middle,23,5,Minimax,minimax,depth,3,d2v,0.5,8382,7873,0,54.262,5,3,0,0.0,1,1,5,1,0
+5x5-middle-3,5,middle,23,5,Alpha-beta,alphabeta,depth,3,d2v,0.5,1345,1178,113,11.521,5,3,0,83.95,1,1,5,1,0
+5x5-middle-3,5,middle,23,5,Alpha-beta + ordering,ordered,depth,3,d2v,0.5,702,609,61,7.277,5,3,0,91.62,1,1,5,1,0
+5x5-middle-3,5,middle,23,5,Minimax,minimax,time,1.0,d2v,-1.0,154368,144050,0,1000.146,1,4,0,,,,,,
+5x5-middle-3,5,middle,23,5,Alpha-beta,alphabeta,time,1.0,d2v,0.5,98368,79598,14596,1000.444,1,5,0,,,,,,
+5x5-middle-3,5,middle,23,5,Alpha-beta + ordering,ordered,time,1.0,d2v,-0.5,67072,45215,18368,1001.149,1,6,0,,,,,,
+5x5-middle-4,5,middle,22,5,Minimax,minimax,depth,1,c2,-1.5,23,22,0,0.163,5,1,0,0.0,1,1,3,1,0
+5x5-middle-4,5,middle,22,5,Alpha-beta,alphabeta,depth,1,c2,-1.5,23,22,0,0.166,5,1,0,0.0,1,1,3,1,0
+5x5-middle-4,5,middle,22,5,Alpha-beta + ordering,ordered,depth,1,c2,-1.5,23,22,0,0.184,5,1,0,0.0,1,1,3,1,0
+5x5-middle-4,5,middle,22,5,Minimax,minimax,depth,2,c2,-3.0,428,405,0,3.077,5,2,0,0.0,1,1,4,0,0.5
+5x5-middle-4,5,middle,22,5,Alpha-beta,alphabeta,depth,2,c2,-3.0,84,61,21,1.129,5,2,0,80.37,1,1,4,0,0.5
+5x5-middle-4,5,middle,22,5,Alpha-beta + ordering,ordered,depth,2,c2,-3.0,90,66,21,1.602,5,2,0,78.97,1,1,4,0,0.5
+5x5-middle-4,5,middle,22,5,Minimax,minimax,depth,3,c2,-2.0,6603,6175,0,46.152,5,3,0,0.0,1,1,5,0,0.5
+5x5-middle-4,5,middle,22,5,Alpha-beta,alphabeta,depth,3,c2,-2.0,886,802,41,7.209,5,3,0,86.58,1,1,5,0,0.5
+5x5-middle-4,5,middle,22,5,Alpha-beta + ordering,ordered,depth,3,c2,-2.0,606,515,63,7.091,5,3,0,90.82,1,1,5,0,0.5
+5x5-middle-4,5,middle,22,5,Minimax,minimax,time,1.0,b4h,-4.5,147328,136446,0,1000.117,1,4,0,,,,,,
+5x5-middle-4,5,middle,22,5,Alpha-beta,alphabeta,time,1.0,b4h,-3.5,93504,71018,18514,1000.039,1,5,0,,,,,,
+5x5-middle-4,5,middle,22,5,Alpha-beta + ordering,ordered,time,1.0,c2,-5.0,75072,54931,15895,1000.135,1,6,0,,,,,,
+5x5-late-1,5,late,8,1,Minimax,minimax,depth,1,c5,5.5,9,8,0,0.077,5,1,0,0.0,1,1,3,1,0
+5x5-late-1,5,late,8,1,Alpha-beta,alphabeta,depth,1,c5,5.5,9,8,0,0.076,5,1,0,0.0,1,1,3,1,0
+5x5-late-1,5,late,8,1,Alpha-beta + ordering,ordered,depth,1,c5,5.5,9,8,0,0.09,5,1,0,0.0,1,1,3,1,0
+5x5-late-1,5,late,8,1,Minimax,minimax,depth,2,c5,4.5,25,16,0,0.126,5,2,0,0.0,1,1,4,1,0
+5x5-late-1,5,late,8,1,Alpha-beta,alphabeta,depth,2,c5,4.5,24,15,6,0.123,5,2,0,4.0,1,1,4,1,0
+5x5-late-1,5,late,8,1,Alpha-beta + ordering,ordered,depth,2,c5,4.5,27,17,7,0.233,5,2,0,-8.0,1,1,4,1,0
+5x5-late-1,5,late,8,1,Minimax,minimax,depth,3,c5,5.5,91,66,0,0.57,5,3,0,0.0,1,1,5,1,0
+5x5-late-1,5,late,8,1,Alpha-beta,alphabeta,depth,3,c5,5.5,84,60,6,0.525,5,3,0,7.69,1,1,5,1,0
+5x5-late-1,5,late,8,1,Alpha-beta + ordering,ordered,depth,3,c5,5.5,79,51,15,0.727,5,3,0,13.19,1,1,5,1,0
+5x5-late-1,5,late,8,1,Minimax,minimax,time,1.0,c5,5.0,243904,152290,0,1000.203,1,10,0,,,,,,
+5x5-late-1,5,late,8,1,Alpha-beta,alphabeta,time,1.0,c5,987,91083,43622,27900,377.762,1,13,0,,,,,,
+5x5-late-1,5,late,8,1,Alpha-beta + ordering,ordered,time,1.0,c5,987,44532,19387,15106,340.049,1,13,0,,,,,,
+5x5-late-2,5,late,11,1,Minimax,minimax,depth,1,c1,0.5,12,11,0,0.096,5,1,0,0.0,1,1,3,1,0
+5x5-late-2,5,late,11,1,Alpha-beta,alphabeta,depth,1,c1,0.5,12,11,0,0.092,5,1,0,0.0,1,1,3,1,0
+5x5-late-2,5,late,11,1,Alpha-beta + ordering,ordered,depth,1,c1,0.5,12,11,0,0.105,5,1,0,0.0,1,1,3,1,0
+5x5-late-2,5,late,11,1,Minimax,minimax,depth,2,c1,-0.5,23,11,0,0.101,5,2,0,0.0,1,1,4,1,0
+5x5-late-2,5,late,11,1,Alpha-beta,alphabeta,depth,2,c1,-0.5,23,11,9,0.104,5,2,0,0.0,1,1,4,1,0
+5x5-late-2,5,late,11,1,Alpha-beta + ordering,ordered,depth,2,c1,-0.5,35,22,10,0.298,5,2,0,-52.17,1,1,4,1,0
+5x5-late-2,5,late,11,1,Minimax,minimax,depth,3,c1,0.5,73,50,0,0.382,5,3,0,0.0,1,1,5,1,0
+5x5-late-2,5,late,11,1,Alpha-beta,alphabeta,depth,3,c1,0.5,73,50,9,0.385,5,3,0,0.0,1,1,5,1,0
+5x5-late-2,5,late,11,1,Alpha-beta + ordering,ordered,depth,3,c1,0.5,108,72,20,0.841,5,3,0,-47.95,1,1,5,1,0
+5x5-late-2,5,late,11,1,Minimax,minimax,time,1.0,c1,1.5,270016,169335,0,1000.143,1,11,0,,,,,,
+5x5-late-2,5,late,11,1,Alpha-beta,alphabeta,time,1.0,c1,0.5,306112,141188,104047,1000.31,1,14,0,,,,,,
+5x5-late-2,5,late,11,1,Alpha-beta + ordering,ordered,time,1.0,c1,1.5,135104,55367,53558,1000.232,1,13,0,,,,,,
+5x5-late-3,5,late,2,1,Minimax,minimax,depth,1,a2,4.5,3,2,0,0.008,5,1,0,0.0,1,1,3,1,0
+5x5-late-3,5,late,2,1,Alpha-beta,alphabeta,depth,1,a2,4.5,3,2,0,0.009,5,1,0,0.0,1,1,3,1,0
+5x5-late-3,5,late,2,1,Alpha-beta + ordering,ordered,depth,1,a2,4.5,3,2,0,0.018,5,1,0,0.0,1,1,3,1,0
+5x5-late-3,5,late,2,1,Minimax,minimax,depth,2,a2,3.5,25,22,0,0.099,5,2,0,0.0,1,1,4,1,0
+5x5-late-3,5,late,2,1,Alpha-beta,alphabeta,depth,2,a2,3.5,25,22,0,0.104,5,2,0,0.0,1,1,4,1,0
+5x5-late-3,5,late,2,1,Alpha-beta + ordering,ordered,depth,2,a2,3.5,18,14,1,0.111,5,2,0,28.0,1,1,4,1,0
+5x5-late-3,5,late,2,1,Minimax,minimax,depth,3,a2,997,79,54,0,0.212,5,3,0,0.0,1,1,5,1,0
+5x5-late-3,5,late,2,1,Alpha-beta,alphabeta,depth,3,a2,997,69,44,20,0.181,5,3,0,12.66,1,1,5,1,0
+5x5-late-3,5,late,2,1,Alpha-beta + ordering,ordered,depth,3,a2,997,48,29,12,0.318,5,3,0,39.24,1,1,5,1,0
+5x5-late-3,5,late,2,1,Minimax,minimax,time,1.0,a2,997,107,78,0,0.332,1,3,0,,,,,,
+5x5-late-3,5,late,2,1,Alpha-beta,alphabeta,time,1.0,a2,997,97,68,20,0.31,1,3,0,,,,,,
+5x5-late-3,5,late,2,1,Alpha-beta + ordering,ordered,time,1.0,a2,997,48,29,12,0.32,1,3,0,,,,,,
+5x5-late-4,5,late,12,1,Minimax,minimax,depth,1,d3,1.5,13,12,0,0.064,5,1,0,0.0,1,1,3,1,0
+5x5-late-4,5,late,12,1,Alpha-beta,alphabeta,depth,1,d3,1.5,13,12,0,0.064,5,1,0,0.0,1,1,3,1,0
+5x5-late-4,5,late,12,1,Alpha-beta + ordering,ordered,depth,1,d3,1.5,13,12,0,0.077,5,1,0,0.0,1,1,3,1,0
+5x5-late-4,5,late,12,1,Minimax,minimax,depth,2,a4v,1.0,35,22,0,0.092,5,2,0,0.0,1,1,4,0,1.0
+5x5-late-4,5,late,12,1,Alpha-beta,alphabeta,depth,2,a4v,1.0,32,19,8,0.091,5,2,0,8.57,1,1,4,0,1.0
+5x5-late-4,5,late,12,1,Alpha-beta + ordering,ordered,depth,2,a4v,1.0,40,26,10,0.231,5,2,0,-14.29,1,1,4,0,1.0
+5x5-late-4,5,late,12,1,Minimax,minimax,depth,3,d3,3.0,141,106,0,0.481,5,3,0,0.0,1,1,5,1,0
+5x5-late-4,5,late,12,1,Alpha-beta,alphabeta,depth,3,d3,3.0,114,86,9,0.436,5,3,0,19.15,1,1,5,1,0
+5x5-late-4,5,late,12,1,Alpha-beta + ordering,ordered,depth,3,d3,3.0,127,86,22,0.709,5,3,0,9.93,1,1,5,1,0
+5x5-late-4,5,late,12,1,Minimax,minimax,time,1.0,d3,995,1902,1320,0,5.398,1,5,0,,,,,,
+5x5-late-4,5,late,12,1,Alpha-beta,alphabeta,time,1.0,d3,995,864,520,190,2.828,1,5,0,,,,,,
+5x5-late-4,5,late,12,1,Alpha-beta + ordering,ordered,time,1.0,d3,995,550,291,163,3.182,1,5,0,,,,,,
+7x7-opening-1,7,opening,72,13,Minimax,minimax,depth,1,d2,-0.5,73,72,0,0.674,5,1,0,0.0,1,1,3,1,0
+7x7-opening-1,7,opening,72,13,Alpha-beta,alphabeta,depth,1,d2,-0.5,73,72,0,0.678,5,1,0,0.0,1,1,3,1,0
+7x7-opening-1,7,opening,72,13,Alpha-beta + ordering,ordered,depth,1,d2,-0.5,73,72,0,0.724,5,1,0,0.0,1,1,3,1,0
+7x7-opening-1,7,opening,72,13,Minimax,minimax,depth,2,d2,-1.5,4995,4922,0,47.078,5,2,0,0.0,1,1,4,1,0
+7x7-opening-1,7,opening,72,13,Alpha-beta,alphabeta,depth,2,d2,-1.5,286,213,71,10.407,5,2,0,94.27,1,1,4,1,0
+7x7-opening-1,7,opening,72,13,Alpha-beta + ordering,ordered,depth,2,d2,-1.5,289,215,71,13.123,5,2,0,94.21,1,1,4,1,0
+7x7-opening-1,7,opening,72,13,Minimax,minimax,depth,3,d2,-0.5,324102,319107,0,3105.056,1,3,0,0.0,1,1,5,1,0
+7x7-opening-1,7,opening,72,13,Alpha-beta,alphabeta,depth,3,d2,-0.5,10141,9855,141,109.083,5,3,0,96.87,1,1,5,1,0
+7x7-opening-1,7,opening,72,13,Alpha-beta + ordering,ordered,depth,3,d2,-0.5,5506,5216,213,83.122,5,3,0,98.3,1,1,5,1,0
+7x7-opening-1,7,opening,72,13,Minimax,minimax,time,1.0,d2,-1.5,103040,101464,0,1000.273,1,2,0,,,,,,
+7x7-opening-1,7,opening,72,13,Alpha-beta,alphabeta,time,1.0,d2,-0.5,31680,24938,6372,1000.511,1,3,0,,,,,,
+7x7-opening-1,7,opening,72,13,Alpha-beta + ordering,ordered,time,1.0,d2,-1.5,26176,20361,5509,1000.841,1,4,0,,,,,,
+7x7-opening-2,7,opening,76,14,Minimax,minimax,depth,1,d3,1.0,77,76,0,0.726,5,1,0,0.0,1,1,3,1,0
+7x7-opening-2,7,opening,76,14,Alpha-beta,alphabeta,depth,1,d3,1.0,77,76,0,0.742,5,1,0,0.0,1,1,3,1,0
+7x7-opening-2,7,opening,76,14,Alpha-beta + ordering,ordered,depth,1,d3,1.0,77,76,0,0.783,5,1,0,0.0,1,1,3,1,0
+7x7-opening-2,7,opening,76,14,Minimax,minimax,depth,2,d3,0.0,5581,5504,0,54.036,5,2,0,0.0,1,1,4,1,0
+7x7-opening-2,7,opening,76,14,Alpha-beta,alphabeta,depth,2,d3,0.0,300,223,75,10.984,5,2,0,94.62,1,1,4,1,0
+7x7-opening-2,7,opening,76,14,Alpha-beta + ordering,ordered,depth,2,d3,0.0,305,227,75,14.219,5,2,0,94.54,1,1,4,1,0
+7x7-opening-2,7,opening,76,14,Minimax,minimax,depth,3,d3,1.0,384791,379210,0,3770.708,1,3,0,0.0,1,1,5,1,0
+7x7-opening-2,7,opening,76,14,Alpha-beta,alphabeta,depth,3,d3,1.0,11163,10863,149,120.246,5,3,0,97.1,1,1,5,1,0
+7x7-opening-2,7,opening,76,14,Alpha-beta + ordering,ordered,depth,3,d3,1.0,6111,5805,225,90.153,5,3,0,98.41,1,1,5,1,0
+7x7-opening-2,7,opening,76,14,Minimax,minimax,time,1.0,d3,0.0,101056,99605,0,1000.534,1,2,0,,,,,,
+7x7-opening-2,7,opening,76,14,Alpha-beta,alphabeta,time,1.0,d3,1.0,32512,25951,6202,1002.757,1,3,0,,,,,,
+7x7-opening-2,7,opening,76,14,Alpha-beta + ordering,ordered,time,1.0,d3,1.0,22784,16777,5770,1002.384,1,3,0,,,,,,
+7x7-opening-3,7,opening,76,14,Minimax,minimax,depth,1,d3,1.0,77,76,0,0.737,5,1,0,0.0,1,1,3,1,0
+7x7-opening-3,7,opening,76,14,Alpha-beta,alphabeta,depth,1,d3,1.0,77,76,0,0.737,5,1,0,0.0,1,1,3,1,0
+7x7-opening-3,7,opening,76,14,Alpha-beta + ordering,ordered,depth,1,d3,1.0,77,76,0,0.775,5,1,0,0.0,1,1,3,1,0
+7x7-opening-3,7,opening,76,14,Minimax,minimax,depth,2,d3,0.0,5581,5504,0,53.871,5,2,0,0.0,1,1,4,1,0
+7x7-opening-3,7,opening,76,14,Alpha-beta,alphabeta,depth,2,d3,0.0,300,223,75,11.186,5,2,0,94.62,1,1,4,1,0
+7x7-opening-3,7,opening,76,14,Alpha-beta + ordering,ordered,depth,2,d3,0.0,305,227,75,14.198,5,2,0,94.54,1,1,4,1,0
+7x7-opening-3,7,opening,76,14,Minimax,minimax,depth,3,d3,1.0,384791,379210,0,3781.291,1,3,0,0.0,1,1,5,1,0
+7x7-opening-3,7,opening,76,14,Alpha-beta,alphabeta,depth,3,d3,1.0,11163,10863,149,120.205,5,3,0,97.1,1,1,5,1,0
+7x7-opening-3,7,opening,76,14,Alpha-beta + ordering,ordered,depth,3,d3,1.0,6111,5805,225,90.731,5,3,0,98.41,1,1,5,1,0
+7x7-opening-3,7,opening,76,14,Minimax,minimax,time,1.0,d3,0.0,100544,99100,0,1000.142,1,2,0,,,,,,
+7x7-opening-3,7,opening,76,14,Alpha-beta,alphabeta,time,1.0,d3,1.0,32448,25919,6171,1000.635,1,3,0,,,,,,
+7x7-opening-3,7,opening,76,14,Alpha-beta + ordering,ordered,time,1.0,d3,1.0,22784,16777,5770,1000.444,1,3,0,,,,,,
+7x7-opening-4,7,opening,69,12,Minimax,minimax,depth,1,d2,1.0,70,69,0,0.724,5,1,0,0.0,1,1,3,1,0
+7x7-opening-4,7,opening,69,12,Alpha-beta,alphabeta,depth,1,d2,1.0,70,69,0,0.728,5,1,0,0.0,1,1,3,1,0
+7x7-opening-4,7,opening,69,12,Alpha-beta + ordering,ordered,depth,1,d2,1.0,70,69,0,0.756,5,1,0,0.0,1,1,3,1,0
+7x7-opening-4,7,opening,69,12,Minimax,minimax,depth,2,d2,0.0,4591,4521,0,48.014,5,2,0,0.0,1,1,4,1,0
+7x7-opening-4,7,opening,69,12,Alpha-beta,alphabeta,depth,2,d2,0.0,207,137,68,10.814,5,2,0,95.49,1,1,4,1,0
+7x7-opening-4,7,opening,69,12,Alpha-beta + ordering,ordered,depth,2,d2,0.0,277,206,68,13.993,5,2,0,93.97,1,1,4,1,0
+7x7-opening-4,7,opening,69,12,Minimax,minimax,depth,3,d2,1.0,285394,280803,0,3011.697,1,3,0,0.0,1,1,5,1,0
+7x7-opening-4,7,opening,69,12,Alpha-beta,alphabeta,depth,3,d2,1.0,4799,4592,136,65.196,5,3,0,98.32,1,1,5,1,0
+7x7-opening-4,7,opening,69,12,Alpha-beta + ordering,ordered,depth,3,d2,1.0,5074,4796,204,86.699,5,3,0,98.22,1,1,5,1,0
+7x7-opening-4,7,opening,69,12,Minimax,minimax,time,1.0,d2,0.0,93056,91569,0,1000.52,1,2,0,,,,,,
+7x7-opening-4,7,opening,69,12,Alpha-beta,alphabeta,time,1.0,d2,-0.5,32256,25853,6025,1003.589,1,4,0,,,,,,
+7x7-opening-4,7,opening,69,12,Alpha-beta + ordering,ordered,time,1.0,d2,-0.5,21184,15869,5064,1000.384,1,4,0,,,,,,
+7x7-middle-1,7,middle,55,9,Minimax,minimax,depth,1,f6h,-3.0,56,55,0,0.631,5,1,0,0.0,1,1,3,1,0.0
+7x7-middle-1,7,middle,55,9,Alpha-beta,alphabeta,depth,1,f6h,-3.0,56,55,0,0.641,5,1,0,0.0,1,1,3,1,0.0
+7x7-middle-1,7,middle,55,9,Alpha-beta + ordering,ordered,depth,1,f5h,-3.0,56,55,0,0.688,5,1,0,0.0,0,1,3,1,0
+7x7-middle-1,7,middle,55,9,Minimax,minimax,depth,2,f6h,-4.5,2920,2864,0,33.559,5,2,0,0.0,1,1,4,1,0.0
+7x7-middle-1,7,middle,55,9,Alpha-beta,alphabeta,depth,2,f6h,-4.5,239,183,53,8.889,5,2,0,91.82,1,1,4,1,0.0
+7x7-middle-1,7,middle,55,9,Alpha-beta + ordering,ordered,depth,2,f5h,-4.5,219,162,54,10.667,5,2,0,92.5,0,1,4,1,0
+7x7-middle-1,7,middle,55,9,Minimax,minimax,depth,3,c6,-3.5,138795,135875,0,1592.63,5,3,0,0.0,1,1,5,1,0.0
+7x7-middle-1,7,middle,55,9,Alpha-beta,alphabeta,depth,3,c6,-3.5,4281,4065,139,64.101,5,3,0,96.92,1,1,5,1,0.0
+7x7-middle-1,7,middle,55,9,Alpha-beta + ordering,ordered,depth,3,f5h,-3.5,3770,3535,165,68.901,5,3,0,97.28,0,1,5,1,0
+7x7-middle-1,7,middle,55,9,Minimax,minimax,time,1.0,f6h,-4.5,86528,84718,0,1000.455,1,2,0,,,,,,
+7x7-middle-1,7,middle,55,9,Alpha-beta,alphabeta,time,1.0,c6,-5.0,37760,31632,5583,1003.809,1,4,0,,,,,,
+7x7-middle-1,7,middle,55,9,Alpha-beta + ordering,ordered,time,1.0,f5h,-5.0,20544,14489,5749,1003.093,1,4,0,,,,,,
+7x7-middle-2,7,middle,58,9,Minimax,minimax,depth,1,d6,1.5,59,58,0,0.567,5,1,0,0.0,1,1,3,1,0
+7x7-middle-2,7,middle,58,9,Alpha-beta,alphabeta,depth,1,d6,1.5,59,58,0,0.574,5,1,0,0.0,1,1,3,1,0
+7x7-middle-2,7,middle,58,9,Alpha-beta + ordering,ordered,depth,1,d6,1.5,59,58,0,0.617,5,1,0,0.0,1,1,3,1,0
+7x7-middle-2,7,middle,58,9,Minimax,minimax,depth,2,d6,0.0,3234,3175,0,31.894,5,2,0,0.0,1,1,4,1,0
+7x7-middle-2,7,middle,58,9,Alpha-beta,alphabeta,depth,2,d6,0.0,174,115,57,7.501,5,2,0,94.62,1,1,4,1,0
+7x7-middle-2,7,middle,58,9,Alpha-beta + ordering,ordered,depth,2,d6,0.0,233,173,57,9.963,5,2,0,92.8,1,1,4,1,0
+7x7-middle-2,7,middle,58,9,Minimax,minimax,depth,3,d6,1.0,166962,163728,0,1667.02,5,3,0,0.0,1,1,5,0,0.5
+7x7-middle-2,7,middle,58,9,Alpha-beta,alphabeta,depth,3,d6,1.0,3466,3292,113,43.785,5,3,0,97.92,1,1,5,0,0.5
+7x7-middle-2,7,middle,58,9,Alpha-beta + ordering,ordered,depth,3,d6,1.0,3634,3400,171,59.115,5,3,0,97.82,1,1,5,0,0.5
+7x7-middle-2,7,middle,58,9,Minimax,minimax,time,1.0,d6,0.0,98752,96843,0,1000.395,1,2,0,,,,,,
+7x7-middle-2,7,middle,58,9,Alpha-beta,alphabeta,time,1.0,d6,0.0,30144,22128,7608,1000.959,1,4,0,,,,,,
+7x7-middle-2,7,middle,58,9,Alpha-beta + ordering,ordered,time,1.0,d6,0.0,25792,19527,5884,1003.287,1,4,0,,,,,,
+7x7-middle-3,7,middle,59,9,Minimax,minimax,depth,1,c2v,6.0,60,59,0,0.673,5,1,0,0.0,1,1,3,1,0
+7x7-middle-3,7,middle,59,9,Alpha-beta,alphabeta,depth,1,c2v,6.0,60,59,0,0.679,5,1,0,0.0,1,1,3,1,0
+7x7-middle-3,7,middle,59,9,Alpha-beta + ordering,ordered,depth,1,c2v,6.0,60,59,0,0.711,5,1,0,0.0,1,1,3,1,0
+7x7-middle-3,7,middle,59,9,Minimax,minimax,depth,2,c2v,4.5,3206,3146,0,36.163,5,2,0,0.0,1,1,4,1,0
+7x7-middle-3,7,middle,59,9,Alpha-beta,alphabeta,depth,2,c2v,4.5,376,316,54,10.538,5,2,0,88.27,1,1,4,1,0
+7x7-middle-3,7,middle,59,9,Alpha-beta + ordering,ordered,depth,2,c2v,4.5,224,163,58,11.338,5,2,0,93.01,1,1,4,1,0
+7x7-middle-3,7,middle,59,9,Minimax,minimax,depth,3,c2v,7.0,164699,161493,0,1825.316,5,3,0,0.0,1,1,5,1,0
+7x7-middle-3,7,middle,59,9,Alpha-beta,alphabeta,depth,3,c2v,7.0,7840,7396,370,116.645,5,3,0,95.24,1,1,5,1,0
+7x7-middle-3,7,middle,59,9,Alpha-beta + ordering,ordered,depth,3,c2v,7.0,3706,3481,161,64.975,5,3,0,97.75,1,1,5,1,0
+7x7-middle-3,7,middle,59,9,Minimax,minimax,time,1.0,c2v,4.5,89408,87684,0,1000.658,1,2,0,,,,,,
+7x7-middle-3,7,middle,59,9,Alpha-beta,alphabeta,time,1.0,c2v,7.0,42816,36616,5700,1001.033,1,3,0,,,,,,
+7x7-middle-3,7,middle,59,9,Alpha-beta + ordering,ordered,time,1.0,c2v,5.0,19648,13683,5671,1004.825,1,4,0,,,,,,
+7x7-middle-4,7,middle,57,9,Minimax,minimax,depth,1,e6,-0.5,58,57,0,0.516,5,1,0,0.0,1,1,3,0,0.5
+7x7-middle-4,7,middle,57,9,Alpha-beta,alphabeta,depth,1,e6,-0.5,58,57,0,0.528,5,1,0,0.0,1,1,3,0,0.5
+7x7-middle-4,7,middle,57,9,Alpha-beta + ordering,ordered,depth,1,e6,-0.5,58,57,0,0.562,5,1,0,0.0,1,1,3,0,0.5
+7x7-middle-4,7,middle,57,9,Minimax,minimax,depth,2,e6,-1.5,3178,3120,0,28.61,5,2,0,0.0,1,1,4,0,0.5
+7x7-middle-4,7,middle,57,9,Alpha-beta,alphabeta,depth,2,e6,-1.5,187,129,56,6.515,5,2,0,94.12,1,1,4,0,0.5
+7x7-middle-4,7,middle,57,9,Alpha-beta + ordering,ordered,depth,2,e6,-1.5,230,171,56,8.828,5,2,0,92.76,1,1,4,0,0.5
+7x7-middle-4,7,middle,57,9,Minimax,minimax,depth,3,d3v,0.5,161291,158113,0,1464.485,5,3,0,0.0,1,1,5,1,0
+7x7-middle-4,7,middle,57,9,Alpha-beta,alphabeta,depth,3,d3v,0.5,4415,4185,163,50.426,5,3,0,97.26,1,1,5,1,0
+7x7-middle-4,7,middle,57,9,Alpha-beta + ordering,ordered,depth,3,d3v,0.5,3827,3543,218,57.854,5,3,0,97.63,1,1,5,1,0
+7x7-middle-4,7,middle,57,9,Minimax,minimax,time,1.0,e6,-1.5,109184,107041,0,1000.173,1,2,0,,,,,,
+7x7-middle-4,7,middle,57,9,Alpha-beta,alphabeta,time,1.0,d3v,-1.5,46208,37974,7648,1001.93,1,4,0,,,,,,
+7x7-middle-4,7,middle,57,9,Alpha-beta + ordering,ordered,time,1.0,d3v,-1.5,29888,22902,6553,1001.938,1,4,0,,,,,,
+7x7-late-1,7,late,1,2,Minimax,minimax,depth,1,d2,-4.0,2,1,0,0.013,5,1,0,0.0,1,1,3,1,0
+7x7-late-1,7,late,1,2,Alpha-beta,alphabeta,depth,1,d2,-4.0,2,1,0,0.011,5,1,0,0.0,1,1,3,1,0
+7x7-late-1,7,late,1,2,Alpha-beta + ordering,ordered,depth,1,d2,-4.0,2,1,0,0.028,5,1,0,0.0,1,1,3,1,0
+7x7-late-1,7,late,1,2,Minimax,minimax,depth,2,d2,-7.5,25,23,0,0.324,5,2,0,0.0,1,1,4,1,0
+7x7-late-1,7,late,1,2,Alpha-beta,alphabeta,depth,2,d2,-7.5,25,23,0,0.328,5,2,0,0.0,1,1,4,1,0
+7x7-late-1,7,late,1,2,Alpha-beta + ordering,ordered,depth,2,d2,-7.5,27,24,0,0.397,5,2,0,-8.0,1,1,4,1,0
+7x7-late-1,7,late,1,2,Minimax,minimax,depth,3,d2,-6.5,71,46,0,0.544,5,3,0,0.0,1,1,5,1,0
+7x7-late-1,7,late,1,2,Alpha-beta,alphabeta,depth,3,d2,-6.5,50,25,21,0.373,5,3,0,29.58,1,1,5,1,0
+7x7-late-1,7,late,1,2,Alpha-beta + ordering,ordered,depth,3,d2,-6.5,76,48,22,1.17,5,3,0,-7.04,1,1,5,1,0
+7x7-late-1,7,late,1,2,Minimax,minimax,time,1.0,d2,-7.5,116736,79336,0,1000.05,1,8,0,,,,,,
+7x7-late-1,7,late,1,2,Alpha-beta,alphabeta,time,1.0,d2,-6.5,128128,73578,34332,1000.285,1,9,0,,,,,,
+7x7-late-1,7,late,1,2,Alpha-beta + ordering,ordered,time,1.0,d2,-6.5,65216,34699,21464,1000.058,1,9,0,,,,,,
+7x7-late-2,7,late,33,2,Minimax,minimax,depth,1,e5,-1.0,34,33,0,0.363,5,1,0,0.0,1,1,3,1,0
+7x7-late-2,7,late,33,2,Alpha-beta,alphabeta,depth,1,e5,-1.0,34,33,0,0.358,5,1,0,0.0,1,1,3,1,0
+7x7-late-2,7,late,33,2,Alpha-beta + ordering,ordered,depth,1,e5,-1.0,34,33,0,0.385,5,1,0,0.0,1,1,3,1,0
+7x7-late-2,7,late,33,2,Minimax,minimax,depth,2,e5,-2.0,1058,1024,0,10.622,5,2,0,0.0,1,1,4,1,0
+7x7-late-2,7,late,33,2,Alpha-beta,alphabeta,depth,2,e5,-2.0,145,111,31,3.46,5,2,0,86.29,1,1,4,1,0
+7x7-late-2,7,late,33,2,Alpha-beta + ordering,ordered,depth,2,e5,-2.0,134,99,32,4.298,5,2,0,87.33,1,1,4,1,0
+7x7-late-2,7,late,33,2,Minimax,minimax,depth,3,e5,-0.5,4916,3858,0,38.898,5,3,0,0.0,1,1,5,1,0
+7x7-late-2,7,late,33,2,Alpha-beta,alphabeta,depth,3,e5,-0.5,390,258,95,9.813,5,3,0,92.07,1,1,5,1,0
+7x7-late-2,7,late,33,2,Alpha-beta + ordering,ordered,depth,3,e5,-0.5,394,259,97,13.134,5,3,0,91.99,1,1,5,1,0
+7x7-late-2,7,late,33,2,Minimax,minimax,time,1.0,e5,0.0,140992,106348,0,1000.324,1,5,0,,,,,,
+7x7-late-2,7,late,33,2,Alpha-beta,alphabeta,time,1.0,e5,0.5,61952,42307,13604,1000.976,1,7,0,,,,,,
+7x7-late-2,7,late,33,2,Alpha-beta + ordering,ordered,time,1.0,e5,-1.5,27392,13498,9439,1001.222,1,8,0,,,,,,
+7x7-late-3,7,late,4,2,Minimax,minimax,depth,1,f1,-5.0,5,4,0,0.039,5,1,0,0.0,1,1,3,1,0
+7x7-late-3,7,late,4,2,Alpha-beta,alphabeta,depth,1,f1,-5.0,5,4,0,0.04,5,1,0,0.0,1,1,3,1,0
+7x7-late-3,7,late,4,2,Alpha-beta + ordering,ordered,depth,1,f1,-5.0,5,4,0,0.056,5,1,0,0.0,1,1,3,1,0
+7x7-late-3,7,late,4,2,Minimax,minimax,depth,2,f1,-6.0,105,100,0,1.384,5,2,0,0.0,1,1,4,1,0
+7x7-late-3,7,late,4,2,Alpha-beta,alphabeta,depth,2,f1,-6.0,58,53,2,0.935,5,2,0,44.76,1,1,4,1,0
+7x7-late-3,7,late,4,2,Alpha-beta + ordering,ordered,depth,2,f1,-6.0,38,32,3,0.879,5,2,0,63.81,1,1,4,1,0
+7x7-late-3,7,late,4,2,Minimax,minimax,depth,3,f1,-5.0,392,287,0,3.216,5,3,0,0.0,1,1,5,1,0
+7x7-late-3,7,late,4,2,Alpha-beta,alphabeta,depth,3,f1,-5.0,144,86,48,1.303,5,3,0,63.27,1,1,5,1,0
+7x7-late-3,7,late,4,2,Alpha-beta + ordering,ordered,depth,3,f1,-5.0,107,68,30,2.26,5,3,0,72.7,1,1,5,1,0
+7x7-late-3,7,late,4,2,Minimax,minimax,time,1.0,f1,-5.0,93568,77226,0,1000.257,1,5,0,,,,,,
+7x7-late-3,7,late,4,2,Alpha-beta,alphabeta,time,1.0,f1,-5.0,108416,70240,27837,1000.577,1,7,0,,,,,,
+7x7-late-3,7,late,4,2,Alpha-beta + ordering,ordered,time,1.0,f1,-6.0,67520,41652,18389,1000.272,1,8,0,,,,,,
+7x7-late-4,7,late,2,2,Minimax,minimax,depth,1,c5,9.0,3,2,0,0.016,5,1,0,0.0,1,1,3,1,0
+7x7-late-4,7,late,2,2,Alpha-beta,alphabeta,depth,1,c5,9.0,3,2,0,0.015,5,1,0,0.0,1,1,3,1,0
+7x7-late-4,7,late,2,2,Alpha-beta + ordering,ordered,depth,1,c5,9.0,3,2,0,0.033,5,1,0,0.0,1,1,3,1,0
+7x7-late-4,7,late,2,2,Minimax,minimax,depth,2,c5,7.5,59,56,0,0.571,5,2,0,0.0,1,1,4,1,0
+7x7-late-4,7,late,2,2,Alpha-beta,alphabeta,depth,2,c5,7.5,59,56,0,0.582,5,2,0,0.0,1,1,4,1,0
+7x7-late-4,7,late,2,2,Alpha-beta + ordering,ordered,depth,2,c5,7.5,35,31,1,0.455,5,2,0,40.68,1,1,4,1,0
+7x7-late-4,7,late,2,2,Minimax,minimax,depth,3,c5,8.5,248,189,0,1.502,5,3,0,0.0,1,1,5,1,0
+7x7-late-4,7,late,2,2,Alpha-beta,alphabeta,depth,3,c5,8.5,141,82,51,0.794,5,3,0,43.15,1,1,5,1,0
+7x7-late-4,7,late,2,2,Alpha-beta + ordering,ordered,depth,3,c5,8.5,100,64,29,1.406,5,3,0,59.68,1,1,5,1,0
+7x7-late-4,7,late,2,2,Minimax,minimax,time,1.0,c5,7.5,131968,104700,0,1000.351,1,6,0,,,,,,
+7x7-late-4,7,late,2,2,Alpha-beta,alphabeta,time,1.0,c5,7.5,155072,95250,42819,1000.331,1,8,0,,,,,,
+7x7-late-4,7,late,2,2,Alpha-beta + ordering,ordered,time,1.0,c5,11.0,83264,37456,38178,1001.48,1,11,0,,,,,,
+9x9-opening-1,9,opening,123,18,Minimax,minimax,depth,1,e2,1.0,124,123,0,1.902,5,1,0,0.0,1,1,3,1,0
+9x9-opening-1,9,opening,123,18,Alpha-beta,alphabeta,depth,1,e2,1.0,124,123,0,1.927,5,1,0,0.0,1,1,3,1,0
+9x9-opening-1,9,opening,123,18,Alpha-beta + ordering,ordered,depth,1,e2,1.0,124,123,0,1.983,5,1,0,0.0,1,1,3,1,0
+9x9-opening-1,9,opening,123,18,Minimax,minimax,depth,2,e2,0.0,14811,14687,0,232.226,5,2,0,0.0,1,1,4,1,0
+9x9-opening-1,9,opening,123,18,Alpha-beta,alphabeta,depth,2,e2,0.0,369,245,122,36.448,5,2,0,97.51,1,1,4,1,0
+9x9-opening-1,9,opening,123,18,Alpha-beta + ordering,ordered,depth,2,e2,0.0,493,368,122,46.079,5,2,0,96.67,1,1,4,1,0
+9x9-opening-1,9,opening,123,18,Minimax,minimax,depth,3,e2,1.5,1716605,1701794,0,27580.086,1,3,0,0.0,1,1,5,1,0
+9x9-opening-1,9,opening,123,18,Alpha-beta,alphabeta,depth,3,e2,1.5,15181,14812,244,294.142,5,3,0,99.12,1,1,5,1,0
+9x9-opening-1,9,opening,123,18,Alpha-beta + ordering,ordered,depth,3,e2,1.5,15672,15178,366,363.31,5,3,0,99.09,1,1,5,1,0
+9x9-opening-1,9,opening,123,18,Minimax,minimax,time,1.0,e2,0.0,62912,62381,0,1000.116,1,2,0,,,,,,
+9x9-opening-1,9,opening,123,18,Alpha-beta,alphabeta,time,1.0,e2,1.5,33984,31745,1968,1002.62,1,3,0,,,,,,
+9x9-opening-1,9,opening,123,18,Alpha-beta + ordering,ordered,time,1.0,e2,1.5,32576,30840,1472,1006.273,1,3,0,,,,,,
+9x9-opening-2,9,opening,132,20,Minimax,minimax,depth,1,e3,1.0,133,132,0,2.012,5,1,0,0.0,1,1,3,1,0
+9x9-opening-2,9,opening,132,20,Alpha-beta,alphabeta,depth,1,e3,1.0,133,132,0,2.009,5,1,0,0.0,1,1,3,1,0
+9x9-opening-2,9,opening,132,20,Alpha-beta + ordering,ordered,depth,1,e3,1.0,133,132,0,2.07,5,1,0,0.0,1,1,3,1,0
+9x9-opening-2,9,opening,132,20,Minimax,minimax,depth,2,e3,0.0,17069,16936,0,260.967,5,2,0,0.0,1,1,4,1,0
+9x9-opening-2,9,opening,132,20,Alpha-beta,alphabeta,depth,2,e3,0.0,524,391,131,39.876,5,2,0,96.93,1,1,4,1,0
+9x9-opening-2,9,opening,132,20,Alpha-beta + ordering,ordered,depth,2,e3,0.0,529,395,131,48.744,5,2,0,96.9,1,1,4,1,0
+9x9-opening-2,9,opening,132,20,Minimax,minimax,depth,3,e3,1.0,2127991,2110922,0,33181.656,1,3,0,0.0,1,1,5,1,0
+9x9-opening-2,9,opening,132,20,Alpha-beta,alphabeta,depth,3,e3,1.0,34139,33615,261,580.341,5,3,0,98.4,1,1,5,1,0
+9x9-opening-2,9,opening,132,20,Alpha-beta + ordering,ordered,depth,3,e3,1.0,17991,17461,393,396.096,5,3,0,99.15,1,1,5,1,0
+9x9-opening-2,9,opening,132,20,Minimax,minimax,time,1.0,e3,0.0,65856,65339,0,1000.288,1,2,0,,,,,,
+9x9-opening-2,9,opening,132,20,Alpha-beta,alphabeta,time,1.0,e3,1.0,53376,52015,952,1006.99,1,3,0,,,,,,
+9x9-opening-2,9,opening,132,20,Alpha-beta + ordering,ordered,time,1.0,e3,1.0,37120,35352,1486,1009.967,1,3,0,,,,,,
+9x9-opening-3,9,opening,129,19,Minimax,minimax,depth,1,e3,2.5,130,129,0,1.927,5,1,0,0.0,1,1,3,1,0
+9x9-opening-3,9,opening,129,19,Alpha-beta,alphabeta,depth,1,e3,2.5,130,129,0,1.937,5,1,0,0.0,1,1,3,1,0
+9x9-opening-3,9,opening,129,19,Alpha-beta + ordering,ordered,depth,1,e3,2.5,130,129,0,2.006,5,1,0,0.0,1,1,3,1,0
+9x9-opening-3,9,opening,129,19,Minimax,minimax,depth,2,e3,1.5,16038,15908,0,241.456,5,2,0,0.0,1,1,4,1,0
+9x9-opening-3,9,opening,129,19,Alpha-beta,alphabeta,depth,2,e3,1.5,385,255,128,36.516,5,2,0,97.6,1,1,4,1,0
+9x9-opening-3,9,opening,129,19,Alpha-beta + ordering,ordered,depth,2,e3,1.5,515,384,128,46.726,5,2,0,96.79,1,1,4,1,0
+9x9-opening-3,9,opening,129,19,Minimax,minimax,depth,3,e3,2.5,1949199,1933161,0,29801.345,1,3,0,0.0,1,1,5,1,0
+9x9-opening-3,9,opening,129,19,Alpha-beta,alphabeta,depth,3,e3,2.5,16673,16288,254,306.786,5,3,0,99.14,1,1,5,1,0
+9x9-opening-3,9,opening,129,19,Alpha-beta + ordering,ordered,depth,3,e3,2.5,17186,16670,382,379.156,5,3,0,99.12,1,1,5,1,0
+9x9-opening-3,9,opening,129,19,Minimax,minimax,time,1.0,e3,1.5,67072,66530,0,1000.591,1,2,0,,,,,,
+9x9-opening-3,9,opening,129,19,Alpha-beta,alphabeta,time,1.0,e3,2.5,36608,34268,2059,1001.096,1,3,0,,,,,,
+9x9-opening-3,9,opening,129,19,Alpha-beta + ordering,ordered,time,1.0,e3,2.5,35200,33368,1557,1002.743,1,3,0,,,,,,
+9x9-opening-4,9,opening,132,20,Minimax,minimax,depth,1,e3,1.0,133,132,0,1.999,5,1,0,0.0,1,1,3,1,0
+9x9-opening-4,9,opening,132,20,Alpha-beta,alphabeta,depth,1,e3,1.0,133,132,0,2.032,5,1,0,0.0,1,1,3,1,0
+9x9-opening-4,9,opening,132,20,Alpha-beta + ordering,ordered,depth,1,e3,1.0,133,132,0,2.078,5,1,0,0.0,1,1,3,1,0
+9x9-opening-4,9,opening,132,20,Minimax,minimax,depth,2,e3,0.0,17069,16936,0,261.113,5,2,0,0.0,1,1,4,1,0
+9x9-opening-4,9,opening,132,20,Alpha-beta,alphabeta,depth,2,e3,0.0,524,391,131,40.007,5,2,0,96.93,1,1,4,1,0
+9x9-opening-4,9,opening,132,20,Alpha-beta + ordering,ordered,depth,2,e3,0.0,529,395,131,48.961,5,2,0,96.9,1,1,4,1,0
+9x9-opening-4,9,opening,132,20,Minimax,minimax,depth,3,e3,1.0,2127991,2110922,0,33234.218,1,3,0,0.0,1,1,5,1,0
+9x9-opening-4,9,opening,132,20,Alpha-beta,alphabeta,depth,3,e3,1.0,34139,33615,261,581.722,5,3,0,98.4,1,1,5,1,0
+9x9-opening-4,9,opening,132,20,Alpha-beta + ordering,ordered,depth,3,e3,1.0,17991,17461,393,397.191,5,3,0,99.15,1,1,5,1,0
+9x9-opening-4,9,opening,132,20,Minimax,minimax,time,1.0,e3,0.0,65920,65403,0,1000.456,1,2,0,,,,,,
+9x9-opening-4,9,opening,132,20,Alpha-beta,alphabeta,time,1.0,e3,1.0,53376,52015,952,1006.565,1,3,0,,,,,,
+9x9-opening-4,9,opening,132,20,Alpha-beta + ordering,ordered,time,1.0,e3,1.0,37120,35352,1486,1010.739,1,3,0,,,,,,
+9x9-middle-1,9,middle,109,13,Minimax,minimax,depth,1,d7,-0.5,110,109,0,2.035,5,1,0,0.0,1,1,3,1,0
+9x9-middle-1,9,middle,109,13,Alpha-beta,alphabeta,depth,1,d7,-0.5,110,109,0,2.016,5,1,0,0.0,1,1,3,1,0
+9x9-middle-1,9,middle,109,13,Alpha-beta + ordering,ordered,depth,1,d7,-0.5,110,109,0,2.097,5,1,0,0.0,1,1,3,1,0
+9x9-middle-1,9,middle,109,13,Minimax,minimax,depth,2,d7,-1.5,11614,11504,0,212.518,5,2,0,0.0,1,1,4,1,0
+9x9-middle-1,9,middle,109,13,Alpha-beta,alphabeta,depth,2,d7,-1.5,438,328,107,35.219,5,2,0,96.23,1,1,4,1,0
+9x9-middle-1,9,middle,109,13,Alpha-beta + ordering,ordered,depth,2,d7,-1.5,437,326,108,42.402,5,2,0,96.24,1,1,4,1,0
+9x9-middle-1,9,middle,109,13,Minimax,minimax,depth,3,d7,-0.5,1186319,1174705,0,21818.375,1,3,0,0.0,1,1,5,1,0
+9x9-middle-1,9,middle,109,13,Alpha-beta,alphabeta,depth,3,d7,-0.5,18032,17434,477,422.05,5,3,0,98.48,1,1,5,1,0
+9x9-middle-1,9,middle,109,13,Alpha-beta + ordering,ordered,depth,3,d7,-0.5,13033,12577,337,337.378,5,3,0,98.9,1,1,5,1,0
+9x9-middle-1,9,middle,109,13,Minimax,minimax,time,1.0,d7,-1.5,54848,54325,0,1000.512,1,2,0,,,,,,
+9x9-middle-1,9,middle,109,13,Alpha-beta,alphabeta,time,1.0,d7,-0.5,43136,41810,971,1000.165,1,3,0,,,,,,
+9x9-middle-1,9,middle,109,13,Alpha-beta + ordering,ordered,time,1.0,d7,-0.5,28544,26659,1627,1000.522,1,3,0,,,,,,
+9x9-middle-2,9,middle,104,13,Minimax,minimax,depth,1,f4,0.5,105,104,0,1.762,5,1,0,0.0,1,1,3,0,3.0
+9x9-middle-2,9,middle,104,13,Alpha-beta,alphabeta,depth,1,f4,0.5,105,104,0,1.772,5,1,0,0.0,1,1,3,0,3.0
+9x9-middle-2,9,middle,104,13,Alpha-beta + ordering,ordered,depth,1,f4,0.5,105,104,0,1.823,5,1,0,0.0,1,1,3,0,3.0
+9x9-middle-2,9,middle,104,13,Minimax,minimax,depth,2,e3,-3.0,10666,10561,0,176.625,5,2,0,0.0,1,1,4,0,1.0
+9x9-middle-2,9,middle,104,13,Alpha-beta,alphabeta,depth,2,e3,-3.0,3588,3483,103,75.157,5,2,0,66.36,1,1,4,0,1.0
+9x9-middle-2,9,middle,104,13,Alpha-beta + ordering,ordered,depth,2,e3,-3.0,980,874,100,44.231,5,2,0,90.81,1,1,4,0,1.0
+9x9-middle-2,9,middle,104,13,Minimax,minimax,depth,3,d5v,-1.0,1037456,1026790,0,17222.911,1,3,0,0.0,1,1,5,1,0
+9x9-middle-2,9,middle,104,13,Alpha-beta,alphabeta,depth,3,d5v,-1.0,54953,49600,5022,1967.296,5,3,0,94.7,1,1,5,1,0
+9x9-middle-2,9,middle,104,13,Alpha-beta + ordering,ordered,depth,3,d5v,-1.0,25462,24737,474,569.326,5,3,0,97.55,1,1,5,1,0
+9x9-middle-2,9,middle,104,13,Minimax,minimax,time,1.0,e3,-3.0,60032,59428,0,1001.004,1,2,0,,,,,,
+9x9-middle-2,9,middle,104,13,Alpha-beta,alphabeta,time,1.0,e3,-3.0,28992,26370,2462,1000.674,1,2,0,,,,,,
+9x9-middle-2,9,middle,104,13,Alpha-beta + ordering,ordered,time,1.0,d5v,-1.0,46976,45765,741,1000.886,1,3,0,,,,,,
+9x9-middle-3,9,middle,105,13,Minimax,minimax,depth,1,f6,0.5,106,105,0,0.764,5,1,0,0.0,1,1,3,0,1.0
+9x9-middle-3,9,middle,105,13,Alpha-beta,alphabeta,depth,1,f6,0.5,106,105,0,0.771,5,1,0,0.0,1,1,3,0,1.0
+9x9-middle-3,9,middle,105,13,Alpha-beta + ordering,ordered,depth,1,f6,0.5,106,105,0,0.823,5,1,0,0.0,1,1,3,0,1.0
+9x9-middle-3,9,middle,105,13,Minimax,minimax,depth,2,f6,-0.5,10655,10549,0,76.512,5,2,0,0.0,1,1,4,0,2.5
+9x9-middle-3,9,middle,105,13,Alpha-beta,alphabeta,depth,2,f6,-0.5,420,314,103,10.804,5,2,0,96.06,1,1,4,0,2.5
+9x9-middle-3,9,middle,105,13,Alpha-beta + ordering,ordered,depth,2,f6,-0.5,421,314,104,16.654,5,2,0,96.05,1,1,4,0,2.5
+9x9-middle-3,9,middle,105,13,Minimax,minimax,depth,3,d3v,2.0,1043720,1033065,0,7538.367,1,3,0,0.0,1,1,5,1,0
+9x9-middle-3,9,middle,105,13,Alpha-beta,alphabeta,depth,3,d3v,2.0,21242,20629,499,190.902,5,3,0,97.96,1,1,5,1,0
+9x9-middle-3,9,middle,105,13,Alpha-beta + ordering,ordered,depth,3,d3v,2.0,12192,11574,504,159.159,5,3,0,98.83,1,1,5,1,0
+9x9-middle-3,9,middle,105,13,Minimax,minimax,time,1.0,f6,-0.5,136512,135133,0,1000.031,1,2,0,,,,,,
+9x9-middle-3,9,middle,105,13,Alpha-beta,alphabeta,time,1.0,d3v,2.0,77632,71790,5268,1000.162,1,3,0,,,,,,
+9x9-middle-3,9,middle,105,13,Alpha-beta + ordering,ordered,time,1.0,d3v,2.0,33472,27632,5559,1004.236,1,3,0,,,,,,
+9x9-middle-4,9,middle,107,13,Minimax,minimax,depth,1,e5,-3.5,108,107,0,1.223,5,1,0,0.0,1,1,3,1,0
+9x9-middle-4,9,middle,107,13,Alpha-beta,alphabeta,depth,1,e5,-3.5,108,107,0,1.235,5,1,0,0.0,1,1,3,1,0
+9x9-middle-4,9,middle,107,13,Alpha-beta + ordering,ordered,depth,1,e5,-3.5,108,107,0,1.289,5,1,0,0.0,1,1,3,1,0
+9x9-middle-4,9,middle,107,13,Minimax,minimax,depth,2,e5,-7.0,11385,11277,0,128.851,5,2,0,0.0,1,1,4,0,0.5
+9x9-middle-4,9,middle,107,13,Alpha-beta,alphabeta,depth,2,e5,-7.0,2482,2374,106,41.986,5,2,0,78.2,1,1,4,0,0.5
+9x9-middle-4,9,middle,107,13,Alpha-beta + ordering,ordered,depth,2,e5,-7.0,533,424,106,29.581,5,2,0,95.32,1,1,4,0,0.5
+9x9-middle-4,9,middle,107,13,Minimax,minimax,depth,3,e5,-6.0,1138720,1127335,0,13088.661,1,3,0,0.0,1,1,5,0,1.5
+9x9-middle-4,9,middle,107,13,Alpha-beta,alphabeta,depth,3,e5,-6.0,44961,42479,2083,841.099,5,3,0,96.05,1,1,5,0,1.5
+9x9-middle-4,9,middle,107,13,Alpha-beta + ordering,ordered,depth,3,e5,-6.0,21687,21153,324,324.001,5,3,0,98.1,1,1,5,0,1.5
+9x9-middle-4,9,middle,107,13,Minimax,minimax,time,1.0,e5,-7.0,85888,85044,0,1000.236,1,2,0,,,,,,
+9x9-middle-4,9,middle,107,13,Alpha-beta,alphabeta,time,1.0,e5,-6.0,54848,51988,2415,1000.354,1,3,0,,,,,,
+9x9-middle-4,9,middle,107,13,Alpha-beta + ordering,ordered,time,1.0,e5,-6.0,40896,38341,2196,1001.118,1,3,0,,,,,,
+9x9-late-1,9,late,2,4,Minimax,minimax,depth,1,c9,0.0,3,2,0,0.029,5,1,0,0.0,1,1,3,1,0
+9x9-late-1,9,late,2,4,Alpha-beta,alphabeta,depth,1,c9,0.0,3,2,0,0.029,5,1,0,0.0,1,1,3,1,0
+9x9-late-1,9,late,2,4,Alpha-beta + ordering,ordered,depth,1,c9,0.0,3,2,0,0.056,5,1,0,0.0,1,1,3,1,0
+9x9-late-1,9,late,2,4,Minimax,minimax,depth,2,c9,-1.0,147,144,0,2.482,5,2,0,0.0,1,1,4,1,0
+9x9-late-1,9,late,2,4,Alpha-beta,alphabeta,depth,2,c9,-1.0,76,73,1,1.509,5,2,0,48.3,1,1,4,1,0
+9x9-late-1,9,late,2,4,Alpha-beta + ordering,ordered,depth,2,c9,-1.0,79,75,1,1.713,5,2,0,46.26,1,1,4,1,0
+9x9-late-1,9,late,2,4,Minimax,minimax,depth,3,c9,0.0,432,285,0,4.418,5,3,0,0.0,1,1,5,1,0
+9x9-late-1,9,late,2,4,Alpha-beta,alphabeta,depth,3,c9,0.0,215,139,72,2.435,5,3,0,50.23,1,1,5,1,0
+9x9-late-1,9,late,2,4,Alpha-beta + ordering,ordered,depth,3,c9,0.0,230,150,73,5.278,5,3,0,46.76,1,1,5,1,0
+9x9-late-1,9,late,2,4,Minimax,minimax,time,1.0,c9,-3.0,83840,64773,0,1000.088,1,4,0,,,,,,
+9x9-late-1,9,late,2,4,Alpha-beta,alphabeta,time,1.0,c9,-2.0,66048,58607,6510,1000.592,1,5,0,,,,,,
+9x9-late-1,9,late,2,4,Alpha-beta + ordering,ordered,time,1.0,c9,-2.0,55424,48732,5919,1000.78,1,5,0,,,,,,
+9x9-late-2,9,late,73,4,Minimax,minimax,depth,1,g8,-4.0,74,73,0,1.351,5,1,0,0.0,1,1,3,0,1.5
+9x9-late-2,9,late,73,4,Alpha-beta,alphabeta,depth,1,g8,-4.0,74,73,0,1.357,5,1,0,0.0,1,1,3,0,1.5
+9x9-late-2,9,late,73,4,Alpha-beta + ordering,ordered,depth,1,g8,-4.0,74,73,0,1.419,5,1,0,0.0,1,1,3,0,1.5
+9x9-late-2,9,late,73,4,Minimax,minimax,depth,2,h7h,-6.5,5256,5182,0,94.646,5,2,0,0.0,1,1,4,1,0
+9x9-late-2,9,late,73,4,Alpha-beta,alphabeta,depth,2,h7h,-6.5,752,678,71,30.564,5,2,0,85.69,1,1,4,1,0
+9x9-late-2,9,late,73,4,Alpha-beta + ordering,ordered,depth,2,h7h,-6.5,421,346,71,29.801,5,2,0,91.99,1,1,4,1,0
+9x9-late-2,9,late,73,4,Minimax,minimax,depth,3,h7h,-5.0,343949,338693,0,6174.008,1,3,0,0.0,1,1,5,1,0
+9x9-late-2,9,late,73,4,Alpha-beta,alphabeta,depth,3,h7h,-5.0,10321,9432,788,372.718,5,3,0,97.0,1,1,5,1,0
+9x9-late-2,9,late,73,4,Alpha-beta + ordering,ordered,depth,3,h7h,-5.0,6529,6208,231,191.736,5,3,0,98.1,1,1,5,1,0
+9x9-late-2,9,late,73,4,Minimax,minimax,time,1.0,h7h,-6.5,55552,54715,0,1000.633,1,2,0,,,,,,
+9x9-late-2,9,late,73,4,Alpha-beta,alphabeta,time,1.0,h7h,-5.0,35776,33878,1545,1001.396,1,3,0,,,,,,
+9x9-late-2,9,late,73,4,Alpha-beta + ordering,ordered,time,1.0,h7h,-5.0,16960,14307,2442,1000.968,1,3,0,,,,,,
+9x9-late-3,9,late,76,4,Minimax,minimax,depth,1,a7h,3.5,77,76,0,1.083,5,1,0,0.0,1,1,3,1,0
+9x9-late-3,9,late,76,4,Alpha-beta,alphabeta,depth,1,a7h,3.5,77,76,0,1.094,5,1,0,0.0,1,1,3,1,0
+9x9-late-3,9,late,76,4,Alpha-beta + ordering,ordered,depth,1,e5v,3.5,77,76,0,1.13,5,1,0,0.0,0,1,3,0,2.5
+9x9-late-3,9,late,76,4,Minimax,minimax,depth,2,a7h,2.5,5656,5579,0,77.822,5,2,0,0.0,1,1,4,1,0
+9x9-late-3,9,late,76,4,Alpha-beta,alphabeta,depth,2,a7h,2.5,311,234,74,16.006,5,2,0,94.5,1,1,4,1,0
+9x9-late-3,9,late,76,4,Alpha-beta + ordering,ordered,depth,2,e5v,2.5,300,222,75,19.542,5,2,0,94.7,0,1,4,0,2.5
+9x9-late-3,9,late,76,4,Minimax,minimax,depth,3,a7h,6.0,390111,384455,0,5331.638,1,3,0,0.0,1,1,5,1,0
+9x9-late-3,9,late,76,4,Alpha-beta,alphabeta,depth,3,a7h,6.0,7610,7302,220,138.854,5,3,0,98.05,1,1,5,1,0
+9x9-late-3,9,late,76,4,Alpha-beta + ordering,ordered,depth,3,a7h,6.0,6713,6270,359,164.291,5,3,0,98.28,1,1,5,1,0
+9x9-late-3,9,late,76,4,Minimax,minimax,time,1.0,a7h,2.5,71232,70219,0,1000.15,1,2,0,,,,,,
+9x9-late-3,9,late,76,4,Alpha-beta,alphabeta,time,1.0,a7h,6.0,21376,15274,5651,1002.438,1,3,0,,,,,,
+9x9-late-3,9,late,76,4,Alpha-beta + ordering,ordered,time,1.0,a7h,6.0,14976,10617,4079,1006.11,1,3,0,,,,,,
+9x9-late-4,9,late,69,4,Minimax,minimax,depth,1,g4h,-9.5,70,69,0,0.97,5,1,0,0.0,1,1,3,1,0
+9x9-late-4,9,late,69,4,Alpha-beta,alphabeta,depth,1,g4h,-9.5,70,69,0,0.966,5,1,0,0.0,1,1,3,1,0
+9x9-late-4,9,late,69,4,Alpha-beta + ordering,ordered,depth,1,g4h,-9.5,70,69,0,1.012,5,1,0,0.0,1,1,3,1,0
+9x9-late-4,9,late,69,4,Minimax,minimax,depth,2,g4h,-10.5,207,137,0,1.704,5,2,0,0.0,1,1,4,1,0
+9x9-late-4,9,late,69,4,Alpha-beta,alphabeta,depth,2,g4h,-10.5,143,73,65,1.105,5,2,0,30.92,1,1,4,1,0
+9x9-late-4,9,late,69,4,Alpha-beta + ordering,ordered,depth,2,g4h,-10.5,210,139,68,3.826,5,2,0,-1.45,1,1,4,1,0
+9x9-late-4,9,late,69,4,Minimax,minimax,depth,3,g6,-9.5,9279,9072,0,126.41,5,3,0,0.0,1,1,5,1,0.0
+9x9-late-4,9,late,69,4,Alpha-beta,alphabeta,depth,3,g6,-9.5,4746,4605,69,64.071,5,3,0,48.85,1,1,5,1,0.0
+9x9-late-4,9,late,69,4,Alpha-beta + ordering,ordered,depth,3,g4h,-9.5,4921,4710,137,72.125,5,3,0,46.97,0,1,5,1,0
+9x9-late-4,9,late,69,4,Minimax,minimax,time,1.0,g6,-10.5,84096,73445,0,1000.577,1,4,0,,,,,,
+9x9-late-4,9,late,69,4,Alpha-beta,alphabeta,time,1.0,g6,-10.5,77440,70632,5655,1000.847,1,4,0,,,,,,
+9x9-late-4,9,late,69,4,Alpha-beta + ordering,ordered,time,1.0,g4h,-10.5,62976,56531,5533,1000.315,1,4,0,,,,,,

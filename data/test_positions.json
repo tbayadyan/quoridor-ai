@@ -1,0 +1,2308 @@
+[
+ {
+  "id": "5x5-opening-1",
+  "size": 5,
+  "phase": "opening",
+  "seed": 5001,
+  "ply_in_game": 2,
+  "game_length": 28,
+  "legal_moves": 36,
+  "walls_left": 8,
+  "state": {
+   "size": 5,
+   "walls_per_player": 4,
+   "pos": [
+    17,
+    7
+   ],
+   "walls_left": [
+    4,
+    4
+   ],
+   "hwalls": [],
+   "vwalls": [],
+   "wall_owner": [],
+   "turn": 0,
+   "ply": 2
+  }
+ },
+ {
+  "id": "5x5-opening-2",
+  "size": 5,
+  "phase": "opening",
+  "seed": 5002,
+  "ply_in_game": 2,
+  "game_length": 14,
+  "legal_moves": 36,
+  "walls_left": 8,
+  "state": {
+   "size": 5,
+   "walls_per_player": 4,
+   "pos": [
+    17,
+    7
+   ],
+   "walls_left": [
+    4,
+    4
+   ],
+   "hwalls": [],
+   "vwalls": [],
+   "wall_owner": [],
+   "turn": 0,
+   "ply": 2
+  }
+ },
+ {
+  "id": "5x5-opening-3",
+  "size": 5,
+  "phase": "opening",
+  "seed": 5003,
+  "ply_in_game": 2,
+  "game_length": 6,
+  "legal_moves": 31,
+  "walls_left": 7,
+  "state": {
+   "size": 5,
+   "walls_per_player": 4,
+   "pos": [
+    22,
+    7
+   ],
+   "walls_left": [
+    3,
+    4
+   ],
+   "hwalls": [],
+   "vwalls": [
+    6
+   ],
+   "wall_owner": [
+    [
+     "V",
+     6,
+     0
+    ]
+   ],
+   "turn": 0,
+   "ply": 2
+  }
+ },
+ {
+  "id": "5x5-opening-4",
+  "size": 5,
+  "phase": "opening",
+  "seed": 5004,
+  "ply_in_game": 2,
+  "game_length": 8,
+  "legal_moves": 36,
+  "walls_left": 8,
+  "state": {
+   "size": 5,
+   "walls_per_player": 4,
+   "pos": [
+    17,
+    7
+   ],
+   "walls_left": [
+    4,
+    4
+   ],
+   "hwalls": [],
+   "vwalls": [],
+   "wall_owner": [],
+   "turn": 0,
+   "ply": 2
+  }
+ },
+ {
+  "id": "5x5-middle-1",
+  "size": 5,
+  "phase": "middle",
+  "seed": 5001,
+  "ply_in_game": 6,
+  "game_length": 28,
+  "legal_moves": 22,
+  "walls_left": 5,
+  "state": {
+   "size": 5,
+   "walls_per_player": 4,
+   "pos": [
+    17,
+    8
+   ],
+   "walls_left": [
+    2,
+    3
+   ],
+   "hwalls": [
+    0,
+    9,
+    11
+   ],
+   "vwalls": [],
+   "wall_owner": [
+    [
+     "H",
+     0,
+     1
+    ],
+    [
+     "H",
+     9,
+     0
+    ],
+    [
+     "H",
+     11,
+     0
+    ]
+   ],
+   "turn": 0,
+   "ply": 6
+  }
+ },
+ {
+  "id": "5x5-middle-2",
+  "size": 5,
+  "phase": "middle",
+  "seed": 5005,
+  "ply_in_game": 10,
+  "game_length": 13,
+  "legal_moves": 18,
+  "walls_left": 3,
+  "state": {
+   "size": 5,
+   "walls_per_player": 4,
+   "pos": [
+    7,
+    8
+   ],
+   "walls_left": [
+    2,
+    1
+   ],
+   "hwalls": [
+    0,
+    2,
+    12
+   ],
+   "vwalls": [
+    14,
+    15
+   ],
+   "wall_owner": [
+    [
+     "H",
+     0,
+     0
+    ],
+    [
+     "H",
+     2,
+     1
+    ],
+    [
+     "H",
+     12,
+     1
+    ],
+    [
+     "V",
+     14,
+     0
+    ],
+    [
+     "V",
+     15,
+     1
+    ]
+   ],
+   "turn": 0,
+   "ply": 10
+  }
+ },
+ {
+  "id": "5x5-middle-3",
+  "size": 5,
+  "phase": "middle",
+  "seed": 5006,
+  "ply_in_game": 7,
+  "game_length": 26,
+  "legal_moves": 23,
+  "walls_left": 5,
+  "state": {
+   "size": 5,
+   "walls_per_player": 4,
+   "pos": [
+    18,
+    6
+   ],
+   "walls_left": [
+    2,
+    3
+   ],
+   "hwalls": [
+    4,
+    6
+   ],
+   "vwalls": [
+    0
+   ],
+   "wall_owner": [
+    [
+     "H",
+     4,
+     0
+    ],
+    [
+     "H",
+     6,
+     0
+    ],
+    [
+     "V",
+     0,
+     1
+    ]
+   ],
+   "turn": 1,
+   "ply": 7
+  }
+ },
+ {
+  "id": "5x5-middle-4",
+  "size": 5,
+  "phase": "middle",
+  "seed": 5008,
+  "ply_in_game": 6,
+  "game_length": 24,
+  "legal_moves": 22,
+  "walls_left": 5,
+  "state": {
+   "size": 5,
+   "walls_per_player": 4,
+   "pos": [
+    12,
+    7
+   ],
+   "walls_left": [
+    3,
+    2
+   ],
+   "hwalls": [
+    5,
+    7
+   ],
+   "vwalls": [
+    8
+   ],
+   "wall_owner": [
+    [
+     "H",
+     5,
+     1
+    ],
+    [
+     "H",
+     7,
+     0
+    ],
+    [
+     "V",
+     8,
+     1
+    ]
+   ],
+   "turn": 0,
+   "ply": 6
+  }
+ },
+ {
+  "id": "5x5-late-1",
+  "size": 5,
+  "phase": "late",
+  "seed": 5001,
+  "ply_in_game": 13,
+  "game_length": 28,
+  "legal_moves": 8,
+  "walls_left": 1,
+  "state": {
+   "size": 5,
+   "walls_per_player": 4,
+   "pos": [
+    17,
+    3
+   ],
+   "walls_left": [
+    0,
+    1
+   ],
+   "hwalls": [
+    0,
+    7,
+    9,
+    11,
+    13
+   ],
+   "vwalls": [
+    6,
+    8
+   ],
+   "wall_owner": [
+    [
+     "H",
+     0,
+     1
+    ],
+    [
+     "H",
+     7,
+     0
+    ],
+    [
+     "H",
+     9,
+     0
+    ],
+    [
+     "H",
+     11,
+     0
+    ],
+    [
+     "H",
+     13,
+     1
+    ],
+    [
+     "V",
+     6,
+     0
+    ],
+    [
+     "V",
+     8,
+     1
+    ]
+   ],
+   "turn": 1,
+   "ply": 13
+  }
+ },
+ {
+  "id": "5x5-late-2",
+  "size": 5,
+  "phase": "late",
+  "seed": 5006,
+  "ply_in_game": 12,
+  "game_length": 26,
+  "legal_moves": 11,
+  "walls_left": 1,
+  "state": {
+   "size": 5,
+   "walls_per_player": 4,
+   "pos": [
+    17,
+    6
+   ],
+   "walls_left": [
+    1,
+    0
+   ],
+   "hwalls": [
+    3,
+    4,
+    6
+   ],
+   "vwalls": [
+    0,
+    5,
+    10,
+    11
+   ],
+   "wall_owner": [
+    [
+     "H",
+     3,
+     1
+    ],
+    [
+     "H",
+     4,
+     0
+    ],
+    [
+     "H",
+     6,
+     0
+    ],
+    [
+     "V",
+     0,
+     1
+    ],
+    [
+     "V",
+     5,
+     0
+    ],
+    [
+     "V",
+     10,
+     1
+    ],
+    [
+     "V",
+     11,
+     1
+    ]
+   ],
+   "turn": 0,
+   "ply": 12
+  }
+ },
+ {
+  "id": "5x5-late-3",
+  "size": 5,
+  "phase": "late",
+  "seed": 5008,
+  "ply_in_game": 21,
+  "game_length": 24,
+  "legal_moves": 2,
+  "walls_left": 1,
+  "state": {
+   "size": 5,
+   "walls_per_player": 4,
+   "pos": [
+    22,
+    10
+   ],
+   "walls_left": [
+    1,
+    0
+   ],
+   "hwalls": [
+    2,
+    5,
+    7,
+    13
+   ],
+   "vwalls": [
+    6,
+    8,
+    9
+   ],
+   "wall_owner": [
+    [
+     "H",
+     2,
+     1
+    ],
+    [
+     "H",
+     5,
+     1
+    ],
+    [
+     "H",
+     7,
+     0
+    ],
+    [
+     "H",
+     13,
+     1
+    ],
+    [
+     "V",
+     6,
+     0
+    ],
+    [
+     "V",
+     8,
+     1
+    ],
+    [
+     "V",
+     9,
+     0
+    ]
+   ],
+   "turn": 1,
+   "ply": 21
+  }
+ },
+ {
+  "id": "5x5-late-4",
+  "size": 5,
+  "phase": "late",
+  "seed": 5011,
+  "ply_in_game": 13,
+  "game_length": 24,
+  "legal_moves": 12,
+  "walls_left": 1,
+  "state": {
+   "size": 5,
+   "walls_per_player": 4,
+   "pos": [
+    7,
+    12
+   ],
+   "walls_left": [
+    0,
+    1
+   ],
+   "hwalls": [
+    1,
+    13
+   ],
+   "vwalls": [
+    2,
+    8,
+    9,
+    11,
+    14
+   ],
+   "wall_owner": [
+    [
+     "H",
+     1,
+     1
+    ],
+    [
+     "H",
+     13,
+     0
+    ],
+    [
+     "V",
+     2,
+     1
+    ],
+    [
+     "V",
+     8,
+     0
+    ],
+    [
+     "V",
+     9,
+     0
+    ],
+    [
+     "V",
+     11,
+     1
+    ],
+    [
+     "V",
+     14,
+     0
+    ]
+   ],
+   "turn": 1,
+   "ply": 13
+  }
+ },
+ {
+  "id": "7x7-opening-1",
+  "size": 7,
+  "phase": "opening",
+  "seed": 7001,
+  "ply_in_game": 2,
+  "game_length": 18,
+  "legal_moves": 72,
+  "walls_left": 13,
+  "state": {
+   "size": 7,
+   "walls_per_player": 7,
+   "pos": [
+    45,
+    10
+   ],
+   "walls_left": [
+    6,
+    7
+   ],
+   "hwalls": [],
+   "vwalls": [
+    2
+   ],
+   "wall_owner": [
+    [
+     "V",
+     2,
+     0
+    ]
+   ],
+   "turn": 0,
+   "ply": 2
+  }
+ },
+ {
+  "id": "7x7-opening-2",
+  "size": 7,
+  "phase": "opening",
+  "seed": 7002,
+  "ply_in_game": 2,
+  "game_length": 10,
+  "legal_moves": 76,
+  "walls_left": 14,
+  "state": {
+   "size": 7,
+   "walls_per_player": 7,
+   "pos": [
+    38,
+    10
+   ],
+   "walls_left": [
+    7,
+    7
+   ],
+   "hwalls": [],
+   "vwalls": [],
+   "wall_owner": [],
+   "turn": 0,
+   "ply": 2
+  }
+ },
+ {
+  "id": "7x7-opening-3",
+  "size": 7,
+  "phase": "opening",
+  "seed": 7003,
+  "ply_in_game": 2,
+  "game_length": 68,
+  "legal_moves": 76,
+  "walls_left": 14,
+  "state": {
+   "size": 7,
+   "walls_per_player": 7,
+   "pos": [
+    38,
+    10
+   ],
+   "walls_left": [
+    7,
+    7
+   ],
+   "hwalls": [],
+   "vwalls": [],
+   "wall_owner": [],
+   "turn": 0,
+   "ply": 2
+  }
+ },
+ {
+  "id": "7x7-opening-4",
+  "size": 7,
+  "phase": "opening",
+  "seed": 7004,
+  "ply_in_game": 2,
+  "game_length": 35,
+  "legal_moves": 69,
+  "walls_left": 12,
+  "state": {
+   "size": 7,
+   "walls_per_player": 7,
+   "pos": [
+    45,
+    3
+   ],
+   "walls_left": [
+    6,
+    6
+   ],
+   "hwalls": [
+    11,
+    23
+   ],
+   "vwalls": [],
+   "wall_owner": [
+    [
+     "H",
+     11,
+     0
+    ],
+    [
+     "H",
+     23,
+     1
+    ]
+   ],
+   "turn": 0,
+   "ply": 2
+  }
+ },
+ {
+  "id": "7x7-middle-1",
+  "size": 7,
+  "phase": "middle",
+  "seed": 7003,
+  "ply_in_game": 9,
+  "game_length": 68,
+  "legal_moves": 55,
+  "walls_left": 9,
+  "state": {
+   "size": 7,
+   "walls_per_player": 7,
+   "pos": [
+    38,
+    16
+   ],
+   "walls_left": [
+    3,
+    6
+   ],
+   "hwalls": [
+    2,
+    12,
+    14,
+    16
+   ],
+   "vwalls": [
+    9
+   ],
+   "wall_owner": [
+    [
+     "H",
+     2,
+     1
+    ],
+    [
+     "H",
+     12,
+     0
+    ],
+    [
+     "H",
+     14,
+     0
+    ],
+    [
+     "H",
+     16,
+     0
+    ],
+    [
+     "V",
+     9,
+     0
+    ]
+   ],
+   "turn": 1,
+   "ply": 9
+  }
+ },
+ {
+  "id": "7x7-middle-2",
+  "size": 7,
+  "phase": "middle",
+  "seed": 7004,
+  "ply_in_game": 5,
+  "game_length": 35,
+  "legal_moves": 58,
+  "walls_left": 9,
+  "state": {
+   "size": 7,
+   "walls_per_player": 7,
+   "pos": [
+    45,
+    3
+   ],
+   "walls_left": [
+    4,
+    5
+   ],
+   "hwalls": [
+    11,
+    23
+   ],
+   "vwalls": [
+    4,
+    8,
+    9
+   ],
+   "wall_owner": [
+    [
+     "H",
+     11,
+     0
+    ],
+    [
+     "H",
+     23,
+     1
+    ],
+    [
+     "V",
+     4,
+     1
+    ],
+    [
+     "V",
+     8,
+     0
+    ],
+    [
+     "V",
+     9,
+     0
+    ]
+   ],
+   "turn": 1,
+   "ply": 5
+  }
+ },
+ {
+  "id": "7x7-middle-3",
+  "size": 7,
+  "phase": "middle",
+  "seed": 7006,
+  "ply_in_game": 9,
+  "game_length": 57,
+  "legal_moves": 59,
+  "walls_left": 9,
+  "state": {
+   "size": 7,
+   "walls_per_player": 7,
+   "pos": [
+    31,
+    11
+   ],
+   "walls_left": [
+    4,
+    5
+   ],
+   "hwalls": [
+    13,
+    21,
+    23,
+    25,
+    27
+   ],
+   "vwalls": [],
+   "wall_owner": [
+    [
+     "H",
+     13,
+     0
+    ],
+    [
+     "H",
+     21,
+     1
+    ],
+    [
+     "H",
+     23,
+     0
+    ],
+    [
+     "H",
+     25,
+     1
+    ],
+    [
+     "H",
+     27,
+     0
+    ]
+   ],
+   "turn": 1,
+   "ply": 9
+  }
+ },
+ {
+  "id": "7x7-middle-4",
+  "size": 7,
+  "phase": "middle",
+  "seed": 7008,
+  "ply_in_game": 11,
+  "game_length": 33,
+  "legal_moves": 57,
+  "walls_left": 9,
+  "state": {
+   "size": 7,
+   "walls_per_player": 7,
+   "pos": [
+    24,
+    4
+   ],
+   "walls_left": [
+    4,
+    5
+   ],
+   "hwalls": [
+    8,
+    18
+   ],
+   "vwalls": [
+    6,
+    9,
+    26
+   ],
+   "wall_owner": [
+    [
+     "H",
+     8,
+     0
+    ],
+    [
+     "H",
+     18,
+     1
+    ],
+    [
+     "V",
+     6,
+     1
+    ],
+    [
+     "V",
+     9,
+     0
+    ],
+    [
+     "V",
+     26,
+     0
+    ]
+   ],
+   "turn": 1,
+   "ply": 11
+  }
+ },
+ {
+  "id": "7x7-late-1",
+  "size": 7,
+  "phase": "late",
+  "seed": 7003,
+  "ply_in_game": 18,
+  "game_length": 68,
+  "legal_moves": 1,
+  "walls_left": 2,
+  "state": {
+   "size": 7,
+   "walls_per_player": 7,
+   "pos": [
+    37,
+    15
+   ],
+   "walls_left": [
+    0,
+    2
+   ],
+   "hwalls": [
+    2,
+    7,
+    11,
+    12,
+    14,
+    16,
+    20,
+    26,
+    31
+   ],
+   "vwalls": [
+    9,
+    25,
+    33
+   ],
+   "wall_owner": [
+    [
+     "H",
+     2,
+     1
+    ],
+    [
+     "H",
+     7,
+     0
+    ],
+    [
+     "H",
+     11,
+     1
+    ],
+    [
+     "H",
+     12,
+     0
+    ],
+    [
+     "H",
+     14,
+     0
+    ],
+    [
+     "H",
+     16,
+     0
+    ],
+    [
+     "H",
+     20,
+     1
+    ],
+    [
+     "H",
+     26,
+     1
+    ],
+    [
+     "H",
+     31,
+     0
+    ],
+    [
+     "V",
+     9,
+     0
+    ],
+    [
+     "V",
+     25,
+     1
+    ],
+    [
+     "V",
+     33,
+     0
+    ]
+   ],
+   "turn": 0,
+   "ply": 18
+  }
+ },
+ {
+  "id": "7x7-late-2",
+  "size": 7,
+  "phase": "late",
+  "seed": 7004,
+  "ply_in_game": 21,
+  "game_length": 35,
+  "legal_moves": 33,
+  "walls_left": 2,
+  "state": {
+   "size": 7,
+   "walls_per_player": 7,
+   "pos": [
+    24,
+    11
+   ],
+   "walls_left": [
+    1,
+    1
+   ],
+   "hwalls": [
+    11,
+    14,
+    16,
+    19,
+    23,
+    28
+   ],
+   "vwalls": [
+    1,
+    4,
+    8,
+    9,
+    13,
+    32
+   ],
+   "wall_owner": [
+    [
+     "H",
+     11,
+     0
+    ],
+    [
+     "H",
+     14,
+     0
+    ],
+    [
+     "H",
+     16,
+     1
+    ],
+    [
+     "H",
+     19,
+     1
+    ],
+    [
+     "H",
+     23,
+     1
+    ],
+    [
+     "H",
+     28,
+     1
+    ],
+    [
+     "V",
+     1,
+     0
+    ],
+    [
+     "V",
+     4,
+     1
+    ],
+    [
+     "V",
+     8,
+     0
+    ],
+    [
+     "V",
+     9,
+     0
+    ],
+    [
+     "V",
+     13,
+     1
+    ],
+    [
+     "V",
+     32,
+     0
+    ]
+   ],
+   "turn": 1,
+   "ply": 21
+  }
+ },
+ {
+  "id": "7x7-late-3",
+  "size": 7,
+  "phase": "late",
+  "seed": 7006,
+  "ply_in_game": 24,
+  "game_length": 57,
+  "legal_moves": 4,
+  "walls_left": 2,
+  "state": {
+   "size": 7,
+   "walls_per_player": 7,
+   "pos": [
+    40,
+    4
+   ],
+   "walls_left": [
+    0,
+    2
+   ],
+   "hwalls": [
+    0,
+    13,
+    15,
+    18,
+    21,
+    23,
+    25,
+    27
+   ],
+   "vwalls": [
+    7,
+    8,
+    10,
+    26
+   ],
+   "wall_owner": [
+    [
+     "H",
+     0,
+     0
+    ],
+    [
+     "H",
+     13,
+     0
+    ],
+    [
+     "H",
+     15,
+     0
+    ],
+    [
+     "H",
+     18,
+     1
+    ],
+    [
+     "H",
+     21,
+     1
+    ],
+    [
+     "H",
+     23,
+     0
+    ],
+    [
+     "H",
+     25,
+     1
+    ],
+    [
+     "H",
+     27,
+     0
+    ],
+    [
+     "V",
+     7,
+     0
+    ],
+    [
+     "V",
+     8,
+     1
+    ],
+    [
+     "V",
+     10,
+     0
+    ],
+    [
+     "V",
+     26,
+     1
+    ]
+   ],
+   "turn": 0,
+   "ply": 24
+  }
+ },
+ {
+  "id": "7x7-late-4",
+  "size": 7,
+  "phase": "late",
+  "seed": 7008,
+  "ply_in_game": 22,
+  "game_length": 33,
+  "legal_moves": 2,
+  "walls_left": 2,
+  "state": {
+   "size": 7,
+   "walls_per_player": 7,
+   "pos": [
+    17,
+    5
+   ],
+   "walls_left": [
+    0,
+    2
+   ],
+   "hwalls": [
+    2,
+    8,
+    10,
+    18,
+    30,
+    32
+   ],
+   "vwalls": [
+    5,
+    6,
+    9,
+    16,
+    25,
+    26
+   ],
+   "wall_owner": [
+    [
+     "H",
+     2,
+     1
+    ],
+    [
+     "H",
+     8,
+     0
+    ],
+    [
+     "H",
+     10,
+     0
+    ],
+    [
+     "H",
+     18,
+     1
+    ],
+    [
+     "H",
+     30,
+     1
+    ],
+    [
+     "H",
+     32,
+     0
+    ],
+    [
+     "V",
+     5,
+     0
+    ],
+    [
+     "V",
+     6,
+     1
+    ],
+    [
+     "V",
+     9,
+     0
+    ],
+    [
+     "V",
+     16,
+     1
+    ],
+    [
+     "V",
+     25,
+     0
+    ],
+    [
+     "V",
+     26,
+     0
+    ]
+   ],
+   "turn": 0,
+   "ply": 22
+  }
+ },
+ {
+  "id": "9x9-opening-1",
+  "size": 9,
+  "phase": "opening",
+  "seed": 9001,
+  "ply_in_game": 2,
+  "game_length": 71,
+  "legal_moves": 123,
+  "walls_left": 18,
+  "state": {
+   "size": 9,
+   "walls_per_player": 10,
+   "pos": [
+    76,
+    4
+   ],
+   "walls_left": [
+    9,
+    9
+   ],
+   "hwalls": [
+    29,
+    61
+   ],
+   "vwalls": [],
+   "wall_owner": [
+    [
+     "H",
+     29,
+     1
+    ],
+    [
+     "H",
+     61,
+     0
+    ]
+   ],
+   "turn": 0,
+   "ply": 2
+  }
+ },
+ {
+  "id": "9x9-opening-2",
+  "size": 9,
+  "phase": "opening",
+  "seed": 9002,
+  "ply_in_game": 2,
+  "game_length": 69,
+  "legal_moves": 132,
+  "walls_left": 20,
+  "state": {
+   "size": 9,
+   "walls_per_player": 10,
+   "pos": [
+    67,
+    13
+   ],
+   "walls_left": [
+    10,
+    10
+   ],
+   "hwalls": [],
+   "vwalls": [],
+   "wall_owner": [],
+   "turn": 0,
+   "ply": 2
+  }
+ },
+ {
+  "id": "9x9-opening-3",
+  "size": 9,
+  "phase": "opening",
+  "seed": 9003,
+  "ply_in_game": 2,
+  "game_length": 15,
+  "legal_moves": 129,
+  "walls_left": 19,
+  "state": {
+   "size": 9,
+   "walls_per_player": 10,
+   "pos": [
+    67,
+    4
+   ],
+   "walls_left": [
+    10,
+    9
+   ],
+   "hwalls": [],
+   "vwalls": [
+    4
+   ],
+   "wall_owner": [
+    [
+     "V",
+     4,
+     1
+    ]
+   ],
+   "turn": 0,
+   "ply": 2
+  }
+ },
+ {
+  "id": "9x9-opening-4",
+  "size": 9,
+  "phase": "opening",
+  "seed": 9004,
+  "ply_in_game": 2,
+  "game_length": 13,
+  "legal_moves": 132,
+  "walls_left": 20,
+  "state": {
+   "size": 9,
+   "walls_per_player": 10,
+   "pos": [
+    67,
+    13
+   ],
+   "walls_left": [
+    10,
+    10
+   ],
+   "hwalls": [],
+   "vwalls": [],
+   "wall_owner": [],
+   "turn": 0,
+   "ply": 2
+  }
+ },
+ {
+  "id": "9x9-middle-1",
+  "size": 9,
+  "phase": "middle",
+  "seed": 9001,
+  "ply_in_game": 11,
+  "game_length": 71,
+  "legal_moves": 109,
+  "walls_left": 13,
+  "state": {
+   "size": 9,
+   "walls_per_player": 10,
+   "pos": [
+    58,
+    12
+   ],
+   "walls_left": [
+    6,
+    7
+   ],
+   "hwalls": [
+    24,
+    27,
+    29,
+    41,
+    59,
+    61
+   ],
+   "vwalls": [
+    62
+   ],
+   "wall_owner": [
+    [
+     "H",
+     24,
+     0
+    ],
+    [
+     "H",
+     27,
+     1
+    ],
+    [
+     "H",
+     29,
+     1
+    ],
+    [
+     "H",
+     41,
+     0
+    ],
+    [
+     "H",
+     59,
+     0
+    ],
+    [
+     "H",
+     61,
+     0
+    ],
+    [
+     "V",
+     62,
+     1
+    ]
+   ],
+   "turn": 1,
+   "ply": 11
+  }
+ },
+ {
+  "id": "9x9-middle-2",
+  "size": 9,
+  "phase": "middle",
+  "seed": 9002,
+  "ply_in_game": 16,
+  "game_length": 69,
+  "legal_moves": 104,
+  "walls_left": 13,
+  "state": {
+   "size": 9,
+   "walls_per_player": 10,
+   "pos": [
+    49,
+    32
+   ],
+   "walls_left": [
+    7,
+    6
+   ],
+   "hwalls": [
+    4,
+    26,
+    35,
+    37,
+    59
+   ],
+   "vwalls": [
+    42,
+    54
+   ],
+   "wall_owner": [
+    [
+     "H",
+     4,
+     0
+    ],
+    [
+     "H",
+     26,
+     1
+    ],
+    [
+     "H",
+     35,
+     1
+    ],
+    [
+     "H",
+     37,
+     0
+    ],
+    [
+     "H",
+     59,
+     0
+    ],
+    [
+     "V",
+     42,
+     1
+    ],
+    [
+     "V",
+     54,
+     1
+    ]
+   ],
+   "turn": 0,
+   "ply": 16
+  }
+ },
+ {
+  "id": "9x9-middle-3",
+  "size": 9,
+  "phase": "middle",
+  "seed": 9005,
+  "ply_in_game": 20,
+  "game_length": 64,
+  "legal_moves": 105,
+  "walls_left": 13,
+  "state": {
+   "size": 9,
+   "walls_per_player": 10,
+   "pos": [
+    23,
+    67
+   ],
+   "walls_left": [
+    7,
+    6
+   ],
+   "hwalls": [
+    4,
+    25,
+    60,
+    62
+   ],
+   "vwalls": [
+    11,
+    13,
+    59
+   ],
+   "wall_owner": [
+    [
+     "H",
+     4,
+     1
+    ],
+    [
+     "H",
+     25,
+     0
+    ],
+    [
+     "H",
+     60,
+     0
+    ],
+    [
+     "H",
+     62,
+     1
+    ],
+    [
+     "V",
+     11,
+     0
+    ],
+    [
+     "V",
+     13,
+     1
+    ],
+    [
+     "V",
+     59,
+     1
+    ]
+   ],
+   "turn": 0,
+   "ply": 20
+  }
+ },
+ {
+  "id": "9x9-middle-4",
+  "size": 9,
+  "phase": "middle",
+  "seed": 9007,
+  "ply_in_game": 18,
+  "game_length": 50,
+  "legal_moves": 107,
+  "walls_left": 13,
+  "state": {
+   "size": 9,
+   "walls_per_player": 10,
+   "pos": [
+    31,
+    49
+   ],
+   "walls_left": [
+    8,
+    5
+   ],
+   "hwalls": [
+    5,
+    19,
+    21,
+    23,
+    47
+   ],
+   "vwalls": [
+    27,
+    32
+   ],
+   "wall_owner": [
+    [
+     "H",
+     5,
+     0
+    ],
+    [
+     "H",
+     19,
+     1
+    ],
+    [
+     "H",
+     21,
+     1
+    ],
+    [
+     "H",
+     23,
+     1
+    ],
+    [
+     "H",
+     47,
+     1
+    ],
+    [
+     "V",
+     27,
+     1
+    ],
+    [
+     "V",
+     32,
+     0
+    ]
+   ],
+   "turn": 0,
+   "ply": 18
+  }
+ },
+ {
+  "id": "9x9-late-1",
+  "size": 9,
+  "phase": "late",
+  "seed": 9001,
+  "ply_in_game": 27,
+  "game_length": 71,
+  "legal_moves": 2,
+  "walls_left": 4,
+  "state": {
+   "size": 9,
+   "walls_per_player": 10,
+   "pos": [
+    56,
+    11
+   ],
+   "walls_left": [
+    4,
+    0
+   ],
+   "hwalls": [
+    10,
+    24,
+    27,
+    29,
+    41,
+    59,
+    61
+   ],
+   "vwalls": [
+    1,
+    11,
+    31,
+    34,
+    35,
+    37,
+    49,
+    53,
+    62
+   ],
+   "wall_owner": [
+    [
+     "H",
+     10,
+     0
+    ],
+    [
+     "H",
+     24,
+     0
+    ],
+    [
+     "H",
+     27,
+     1
+    ],
+    [
+     "H",
+     29,
+     1
+    ],
+    [
+     "H",
+     41,
+     0
+    ],
+    [
+     "H",
+     59,
+     0
+    ],
+    [
+     "H",
+     61,
+     0
+    ],
+    [
+     "V",
+     1,
+     0
+    ],
+    [
+     "V",
+     11,
+     1
+    ],
+    [
+     "V",
+     31,
+     1
+    ],
+    [
+     "V",
+     34,
+     1
+    ],
+    [
+     "V",
+     35,
+     1
+    ],
+    [
+     "V",
+     37,
+     1
+    ],
+    [
+     "V",
+     49,
+     1
+    ],
+    [
+     "V",
+     53,
+     1
+    ],
+    [
+     "V",
+     62,
+     1
+    ]
+   ],
+   "turn": 1,
+   "ply": 27
+  }
+ },
+ {
+  "id": "9x9-late-2",
+  "size": 9,
+  "phase": "late",
+  "seed": 9002,
+  "ply_in_game": 29,
+  "game_length": 69,
+  "legal_moves": 73,
+  "walls_left": 4,
+  "state": {
+   "size": 9,
+   "walls_per_player": 10,
+   "pos": [
+    59,
+    24
+   ],
+   "walls_left": [
+    2,
+    2
+   ],
+   "hwalls": [
+    4,
+    6,
+    26,
+    35,
+    37,
+    39,
+    59
+   ],
+   "vwalls": [
+    11,
+    13,
+    22,
+    27,
+    38,
+    40,
+    42,
+    51,
+    54
+   ],
+   "wall_owner": [
+    [
+     "H",
+     4,
+     0
+    ],
+    [
+     "H",
+     6,
+     0
+    ],
+    [
+     "H",
+     26,
+     1
+    ],
+    [
+     "H",
+     35,
+     1
+    ],
+    [
+     "H",
+     37,
+     0
+    ],
+    [
+     "H",
+     39,
+     1
+    ],
+    [
+     "H",
+     59,
+     0
+    ],
+    [
+     "V",
+     11,
+     0
+    ],
+    [
+     "V",
+     13,
+     1
+    ],
+    [
+     "V",
+     22,
+     0
+    ],
+    [
+     "V",
+     27,
+     0
+    ],
+    [
+     "V",
+     38,
+     1
+    ],
+    [
+     "V",
+     40,
+     0
+    ],
+    [
+     "V",
+     42,
+     1
+    ],
+    [
+     "V",
+     51,
+     1
+    ],
+    [
+     "V",
+     54,
+     1
+    ]
+   ],
+   "turn": 1,
+   "ply": 29
+  }
+ },
+ {
+  "id": "9x9-late-3",
+  "size": 9,
+  "phase": "late",
+  "seed": 9005,
+  "ply_in_game": 31,
+  "game_length": 64,
+  "legal_moves": 76,
+  "walls_left": 4,
+  "state": {
+   "size": 9,
+   "walls_per_player": 10,
+   "pos": [
+    23,
+    67
+   ],
+   "walls_left": [
+    1,
+    3
+   ],
+   "hwalls": [
+    4,
+    10,
+    19,
+    25,
+    30,
+    49,
+    60,
+    62
+   ],
+   "vwalls": [
+    2,
+    7,
+    11,
+    13,
+    29,
+    43,
+    55,
+    59
+   ],
+   "wall_owner": [
+    [
+     "H",
+     4,
+     1
+    ],
+    [
+     "H",
+     10,
+     0
+    ],
+    [
+     "H",
+     19,
+     1
+    ],
+    [
+     "H",
+     25,
+     0
+    ],
+    [
+     "H",
+     30,
+     0
+    ],
+    [
+     "H",
+     49,
+     0
+    ],
+    [
+     "H",
+     60,
+     0
+    ],
+    [
+     "H",
+     62,
+     1
+    ],
+    [
+     "V",
+     2,
+     0
+    ],
+    [
+     "V",
+     7,
+     1
+    ],
+    [
+     "V",
+     11,
+     0
+    ],
+    [
+     "V",
+     13,
+     1
+    ],
+    [
+     "V",
+     29,
+     1
+    ],
+    [
+     "V",
+     43,
+     0
+    ],
+    [
+     "V",
+     55,
+     0
+    ],
+    [
+     "V",
+     59,
+     1
+    ]
+   ],
+   "turn": 1,
+   "ply": 31
+  }
+ },
+ {
+  "id": "9x9-late-4",
+  "size": 9,
+  "phase": "late",
+  "seed": 9007,
+  "ply_in_game": 28,
+  "game_length": 50,
+  "legal_moves": 69,
+  "walls_left": 4,
+  "state": {
+   "size": 9,
+   "walls_per_player": 10,
+   "pos": [
+    32,
+    49
+   ],
+   "walls_left": [
+    4,
+    0
+   ],
+   "hwalls": [
+    5,
+    17,
+    19,
+    21,
+    23,
+    28,
+    30,
+    44,
+    47
+   ],
+   "vwalls": [
+    3,
+    7,
+    16,
+    27,
+    32,
+    43,
+    45
+   ],
+   "wall_owner": [
+    [
+     "H",
+     5,
+     0
+    ],
+    [
+     "H",
+     17,
+     1
+    ],
+    [
+     "H",
+     19,
+     1
+    ],
+    [
+     "H",
+     21,
+     1
+    ],
+    [
+     "H",
+     23,
+     1
+    ],
+    [
+     "H",
+     28,
+     1
+    ],
+    [
+     "H",
+     30,
+     1
+    ],
+    [
+     "H",
+     44,
+     0
+    ],
+    [
+     "H",
+     47,
+     1
+    ],
+    [
+     "V",
+     3,
+     0
+    ],
+    [
+     "V",
+     7,
+     0
+    ],
+    [
+     "V",
+     16,
+     1
+    ],
+    [
+     "V",
+     27,
+     1
+    ],
+    [
+     "V",
+     32,
+     0
+    ],
+    [
+     "V",
+     43,
+     1
+    ],
+    [
+     "V",
+     45,
+     0
+    ]
+   ],
+   "turn": 0,
+   "ply": 28
+  }
+ }
+]
